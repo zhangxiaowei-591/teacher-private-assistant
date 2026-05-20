@@ -49,9 +49,9 @@ export function Welcome({
         )}
       </div>
       {searchParams.get("mode") === "skill" ? (
-        <div className="text-muted-foreground text-sm">
+        <div className="text-muted-foreground max-w-2xl text-sm leading-6">
           {t.welcome.createYourOwnSkillDescription.includes("\n") ? (
-            <pre className="font-sans whitespace-pre">
+            <pre className="font-sans whitespace-pre-wrap">
               {t.welcome.createYourOwnSkillDescription}
             </pre>
           ) : (
@@ -59,9 +59,9 @@ export function Welcome({
           )}
         </div>
       ) : (
-        <div className="text-muted-foreground text-sm">
+        <div className="text-muted-foreground max-w-2xl text-sm leading-6">
           {t.welcome.description.includes("\n") ? (
-            <pre className="font-sans whitespace-pre">
+            <pre className="font-sans whitespace-pre-wrap">
               {t.welcome.description}
             </pre>
           ) : (

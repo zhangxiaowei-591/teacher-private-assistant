@@ -27,6 +27,13 @@ This file records implementation progress, verification, and the next useful ste
   - `feature/foundation`
   - `feature/teacher-capabilities`
   - `feature/teacher-ui`
+- Reworked the workspace welcome copy toward a teacher-private-assistant entry experience.
+- Replaced generic quick suggestions with four teacher workflows:
+  - lesson plan and courseware
+  - quiz and paper generation
+  - assignment grading and learning analysis
+  - student management and communication support
+- Added teacher-assistant positioning to the default lead-agent system prompt.
 
 ### Verification
 
@@ -38,19 +45,26 @@ This file records implementation progress, verification, and the next useful ste
 - DeerFlow model factory loaded `qwen3.5-plus` and returned a response.
 - `git worktree list` now shows only `deer-flow-src` on `main`.
 - `git branch --list` now shows only `main`.
+- `pnpm lint` passed after the teacher workspace entry update.
+- `pnpm typecheck` passed after the teacher workspace entry update.
+- `python3 -m py_compile` passed for `lead_agent/prompt.py` with `PYTHONPYCACHEPREFIX=/private/tmp/deerflow-pycache`.
+- `git diff --check` passed.
+- Browser verification on `http://localhost:2026/workspace/chats/new` showed the teacher welcome copy and four task shortcuts.
+- Clicking `课件/教案` filled the structured lesson-plan prompt and selected the editable context placeholder.
+- A real chat request for an eighth-grade Chinese lesson plan for `《背影》` generated a Markdown lesson-plan artifact.
 
 ### Known Gaps
 
 - Full backend and frontend test suites have not been run after the local baseline snapshot.
 - Persistent checkpointer/store is not yet configured; thread list may be lost on server restart.
-- Many non-auth UI surfaces still use DeerFlow generic copy.
+- Some secondary UI surfaces still use DeerFlow generic copy.
 - Normal work should continue in `deer-flow-src/main`; create temporary worktrees only for risky isolated experiments.
 
 ### Next Step
 
-Start the first productization iteration in `deer-flow-src/main`:
+Continue the first productization iteration in `deer-flow-src/main`:
 
 1. configure persistence/checkpointer
-2. localize core workspace entry copy
-3. add four teacher task shortcuts
-4. update the assistant persona toward teacher workflows
+2. visually verify the teacher workspace entry on desktop and mobile
+3. test the four teacher task shortcuts in a real chat
+4. refine generated output templates for each teacher workflow

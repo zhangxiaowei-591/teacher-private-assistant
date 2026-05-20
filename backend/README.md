@@ -46,7 +46,7 @@ The single LangGraph agent (`lead_agent`) is the runtime entry point, created vi
 - **Middleware chain** for cross-cutting concerns (9 middlewares)
 - **Tool system** with sandbox, MCP, community, and built-in tools
 - **Subagent delegation** for parallel task execution
-- **System prompt** with skills injection, memory context, and working directory guidance
+- **System prompt** with teacher-assistant positioning, skills injection, memory context, and working directory guidance
 
 ### Middleware Chain
 

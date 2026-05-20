@@ -1,11 +1,11 @@
 ﻿import {
+  BookOpenIcon,
+  ClipboardCheckIcon,
   CompassIcon,
-  GraduationCapIcon,
+  FileQuestionIcon,
   ImageIcon,
-  MicroscopeIcon,
-  PenLineIcon,
-  ShapesIcon,
   SparklesIcon,
+  UsersIcon,
   VideoIcon,
 } from "lucide-react";
 
@@ -60,9 +60,9 @@ export const zhCN: Translations = {
 
   // Welcome
   welcome: {
-    greeting: "你好，欢迎回来！",
+    greeting: "你好，我是你的教师私人助理",
     description:
-      "欢迎使用 🦌 DeerFlow，一个完全开源的超级智能体。通过内置和自定义的 Skills，\nDeerFlow 可以帮你搜索网络、分析数据，还能为你生成幻灯片、\n图片、视频、播客及网页等，几乎可以做任何事情。",
+      "我可以帮你快速完成课件与教案、出题组卷、作业批改与学情分析、\n学生管理与家校沟通等高频教学工作。你可以从下方任务入口开始，\n也可以直接描述教学场景、学生情况和期望产出。",
 
     createYourOwnSkill: "创建你自己的 Agent SKill",
     createYourOwnSkillDescription:
@@ -79,7 +79,7 @@ export const zhCN: Translations = {
 
   // Input Box
   inputBox: {
-    placeholder: "今天我能为你做些什么？",
+    placeholder: "今天要一起处理哪项教学工作？",
     createSkillPrompt:
       "我们一起用 skill-creator 技能来创建一个技能吧。先问问我希望这个技能能做什么。",
     addAttachments: "添加附件",
@@ -103,8 +103,9 @@ export const zhCN: Translations = {
     reasoningEffortHigh: "高",
     reasoningEffortHighDescription: "全维度逻辑推演 + 多路径验证 + 反推校验",
     searchModels: "搜索模型...",
-    surpriseMe: "小惊喜",
-    surpriseMePrompt: "给我一个小惊喜吧",
+    surpriseMe: "生成教学灵感",
+    surpriseMePrompt:
+      "请基于一线教师的真实工作，给我 3 个今天可以立刻使用的教学改进灵感，并说明适用场景、准备材料和预期效果。",
     followupLoading: "正在生成可能的后续问题...",
     followupConfirmTitle: "发送建议问题？",
     followupConfirmDescription: "当前输入框已有内容，选择发送方式。",
@@ -112,24 +113,28 @@ export const zhCN: Translations = {
     followupConfirmReplace: "替换并发送",
     suggestions: [
       {
-        suggestion: "写作",
-        prompt: "撰写一篇关于[主题]的博客文章",
-        icon: PenLineIcon,
+        suggestion: "课件/教案",
+        prompt:
+          "请帮我设计一份[学段/年级/学科/课题]的教学方案，并输出：教学目标、重难点、课堂流程、板书设计、课件大纲、课堂提问、练习设计和课后作业。请先指出还需要我补充哪些关键信息。",
+        icon: BookOpenIcon,
       },
       {
-        suggestion: "研究",
-        prompt: "深入浅出的研究一下[主题]，并总结发现。",
-        icon: MicroscopeIcon,
+        suggestion: "出题组卷",
+        prompt:
+          "请围绕[学段/年级/学科/知识点/考试场景]帮我出一套试题，并输出：命题目标、题型结构、试题、参考答案、解析、难度分布和考点对应表。请先询问我缺少的约束条件。",
+        icon: FileQuestionIcon,
       },
       {
-        suggestion: "收集",
-        prompt: "从[来源]收集数据并创建报告。",
-        icon: ShapesIcon,
+        suggestion: "批改分析",
+        prompt:
+          "请帮我分析[作业/试卷/学生答案/成绩数据]，输出：共性问题、典型错误、知识点掌握情况、分层辅导建议、讲评课流程和给学生的反馈话术。请先告诉我需要上传或补充哪些材料。",
+        icon: ClipboardCheckIcon,
       },
       {
-        suggestion: "学习",
-        prompt: "学习关于[主题]并创建教程。",
-        icon: GraduationCapIcon,
+        suggestion: "学生管理",
+        prompt:
+          "请帮我处理[学生管理/班级沟通/家校沟通/个别学生支持]场景，输出：情况判断、沟通策略、行动清单、风险提醒和可直接使用的话术。请先问我必要的背景信息。",
+        icon: UsersIcon,
       },
     ],
     suggestionsCreate: [
