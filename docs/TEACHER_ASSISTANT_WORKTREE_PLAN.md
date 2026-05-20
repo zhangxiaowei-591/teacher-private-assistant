@@ -1,4 +1,4 @@
-# Teacher Assistant Context And Worktree Plan
+# Teacher Assistant Context And Workspace Plan
 
 This repo is the DeerFlow-based development base for the teacher private assistant.
 
@@ -6,7 +6,7 @@ This repo is the DeerFlow-based development base for the teacher private assista
 
 Use `deer-flow-src/main` as the primary development line.
 
-The extra worktrees are now reserved for isolated experiments, risky refactors, or parallel trial work. They are not the default development path. This keeps Git history and integration simple while still preserving a way to split work when context or risk grows.
+The old backup worktree folders have been removed. Normal development now uses one codebase and multiple Codex windows, with each window anchored by a task context document. This keeps Git history and integration simple while still limiting chat-context growth.
 
 For normal iterations:
 
@@ -15,12 +15,14 @@ For normal iterations:
 3. Commit after a verified unit of progress.
 4. Record decisions and next steps in the project context docs.
 
-Use a separate worktree only when one of these is true:
+Create a temporary separate worktree only when one of these is true:
 
 - a change may destabilize the currently runnable app
 - two approaches need to be compared
 - a separate Codex window needs a clean bounded workspace
 - the task has a clear ownership boundary and should not mix with the main working tree yet
+
+If a temporary worktree is created, give it a specific short-lived branch name and delete it after the experiment is merged or abandoned.
 
 ## Baseline
 
@@ -43,7 +45,7 @@ Local runtime files are intentionally not tracked:
 - `frontend/node_modules/`
 - `frontend/.next/`
 
-When a new worktree needs to run independently, copy the local-only config files from the main worktree:
+When a temporary worktree needs to run independently, copy the local-only config files from the main worktree:
 
 ```bash
 cp ../deer-flow-src/.env ./.env
@@ -67,15 +69,15 @@ New Codex windows should first read these docs instead of relying on a long chat
 
 These documents are the lightweight project memory for handoff, review, and context recovery.
 
-## Backup Worktrees
+## Multi-Window Task Context
+
+Use these task docs to split future Codex windows without splitting the repository:
 
 ### Foundation
 
-Path: `../deer-flow-foundation`
+Doc: `docs/TASKS_FOUNDATION.md`
 
-Branch: `feature/foundation`
-
-Owns:
+Focus:
 
 - model and provider configuration
 - persistence and checkpointer setup
@@ -85,11 +87,9 @@ Owns:
 
 ### Capabilities
 
-Path: `../deer-flow-capabilities`
+Doc: `docs/TASKS_CAPABILITIES.md`
 
-Branch: `feature/teacher-capabilities`
-
-Owns:
+Focus:
 
 - teacher assistant persona and system prompts
 - lesson plan and courseware generation workflow
@@ -100,11 +100,9 @@ Owns:
 
 ### UI
 
-Path: `../deer-flow-ui`
+Doc: `docs/TASKS_UI.md`
 
-Branch: `feature/teacher-ui`
-
-Owns:
+Focus:
 
 - Chinese interface polish
 - workspace landing state
@@ -116,7 +114,7 @@ Owns:
 ## Operating Rules
 
 - Prefer `deer-flow-src/main` for normal development.
-- Keep work scoped to a backup worktree only when that worktree is intentionally activated.
+- Keep one Git working tree unless a temporary isolation branch is intentionally created.
 - Keep `.env`, `config.yaml`, runtime state, dependency folders, and logs out of Git.
-- Before merging between worktrees, run at least `pnpm lint` and `pnpm typecheck` for frontend changes, and the relevant backend checks for backend changes.
+- Before merging any temporary worktree back into `main`, run at least `pnpm lint` and `pnpm typecheck` for frontend changes, and the relevant backend checks for backend changes.
 - Use `main` as the stable integration baseline until the project has a remote repository and formal branch policy.

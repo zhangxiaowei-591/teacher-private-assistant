@@ -43,7 +43,7 @@ Security note:
 
 ## 2026-05-20: Mainline-First Development
 
-Decision: normal development continues in `deer-flow-src/main`; extra worktrees are backup isolation spaces.
+Decision: normal development continues in `deer-flow-src/main`; multiple Codex windows use task context docs instead of long-running parallel worktrees.
 
 Reasoning:
 
@@ -51,7 +51,7 @@ Reasoning:
 - Mainline-first reduces merge overhead.
 - Context growth is handled with project docs and task-specific windows, not mandatory branch splitting.
 
-Use backup worktrees when:
+Use temporary worktrees only when:
 
 - testing a risky refactor
 - comparing two implementation approaches
@@ -61,6 +61,11 @@ Use backup worktrees when:
 Rejected:
 
 - Keep three long-running parallel worktrees active for every iteration. Rejected because it increases sync and merge overhead without enough benefit at this stage.
+
+Implementation note:
+
+- The old backup worktree folders and branches were removed after the user confirmed the mainline-first workflow.
+- Future worktrees should be short-lived and deleted after merge or abandonment.
 
 ## 2026-05-20: Context Is Managed By Docs, Not Long Chat History
 
@@ -72,6 +77,9 @@ Required context docs:
 - `TEACHER_ASSISTANT_DECISIONS.md`
 - `TEACHER_ASSISTANT_DEVLOG.md`
 - `TEACHER_ASSISTANT_WORKTREE_PLAN.md`
+- `TASKS_FOUNDATION.md`
+- `TASKS_CAPABILITIES.md`
+- `TASKS_UI.md`
 
 Reasoning:
 

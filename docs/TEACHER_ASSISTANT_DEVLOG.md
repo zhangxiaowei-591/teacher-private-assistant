@@ -16,15 +16,17 @@ This file records implementation progress, verification, and the next useful ste
 - Localized the initial auth/setup page and login page copy.
 - Changed global metadata title/description to teacher assistant copy.
 - Created local baseline commit `3ffb3c0`.
-- Created backup worktrees:
-  - `deer-flow-foundation`
-  - `deer-flow-capabilities`
-  - `deer-flow-ui`
-- Adopted mainline-first development with worktrees as backup isolation spaces.
+- Initially evaluated temporary isolation worktrees, then adopted one-main-branch development.
 - Added task-specific context files for future focused Codex windows:
   - `TASKS_FOUNDATION.md`
   - `TASKS_CAPABILITIES.md`
   - `TASKS_UI.md`
+- Removed the backup worktree folders after the user selected one-main-branch development.
+- Pruned stale Git worktree metadata.
+- Deleted the old backup feature branches:
+  - `feature/foundation`
+  - `feature/teacher-capabilities`
+  - `feature/teacher-ui`
 
 ### Verification
 
@@ -34,14 +36,15 @@ This file records implementation progress, verification, and the next useful ste
 - `curl -I http://localhost:2026` returned `200 OK`.
 - DashScope direct call to `qwen3.5-plus` returned `200`.
 - DeerFlow model factory loaded `qwen3.5-plus` and returned a response.
+- `git worktree list` now shows only `deer-flow-src` on `main`.
+- `git branch --list` now shows only `main`.
 
 ### Known Gaps
 
 - Full backend and frontend test suites have not been run after the local baseline snapshot.
 - Persistent checkpointer/store is not yet configured; thread list may be lost on server restart.
 - Many non-auth UI surfaces still use DeerFlow generic copy.
-- Worktrees exist, but normal work should continue in `deer-flow-src/main` unless isolation is intentionally needed.
-- Backup worktrees are clean and can be removed if the user explicitly requests cleanup.
+- Normal work should continue in `deer-flow-src/main`; create temporary worktrees only for risky isolated experiments.
 
 ### Next Step
 

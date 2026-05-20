@@ -20,7 +20,8 @@ Initial focus:
 - DashScope OpenAI-compatible model access works with `qwen3.5-plus`.
 - First-pass Chinese auth and metadata text is in place.
 - Local secrets and runtime config are untracked.
-- Worktree backup directories exist but normal development should continue in `deer-flow-src/main`.
+- Normal development now continues in `deer-flow-src/main`.
+- Multiple Codex windows should use task context docs instead of long-running parallel worktrees.
 
 ## Phase 1: Foundation Stabilization
 
