@@ -1,0 +1,87 @@
+# Teacher Assistant Worktree Plan
+
+This repo is the DeerFlow-based development base for the teacher private assistant.
+
+## Baseline
+
+The `main` branch is the local baseline that preserves the currently working DeerFlow setup:
+
+- local development runs through `make dev`
+- the app is served at `http://localhost:2026`
+- DashScope OpenAI-compatible access is configured locally through `.env`
+- the local model config uses `qwen3.5-plus`
+- first-pass Chinese auth and metadata text is in place
+
+Local runtime files are intentionally not tracked:
+
+- `.env`
+- `frontend/.env`
+- `config.yaml`
+- `logs/`
+- `backend/.deer-flow/`
+- `backend/.venv/`
+- `frontend/node_modules/`
+- `frontend/.next/`
+
+When a new worktree needs to run independently, copy the local-only config files from the main worktree:
+
+```bash
+cp ../deer-flow-src/.env ./.env
+cp ../deer-flow-src/config.yaml ./config.yaml
+cp ../deer-flow-src/frontend/.env ./frontend/.env
+```
+
+Do not commit those files.
+
+## Worktrees
+
+### Foundation
+
+Path: `../deer-flow-foundation`
+
+Branch: `feature/foundation`
+
+Owns:
+
+- model and provider configuration
+- persistence and checkpointer setup
+- authentication and account setup behavior
+- startup scripts and local/Docker development notes
+- operational logs, diagnostics, and environment health
+
+### Capabilities
+
+Path: `../deer-flow-capabilities`
+
+Branch: `feature/teacher-capabilities`
+
+Owns:
+
+- teacher assistant persona and system prompts
+- lesson plan and courseware generation workflow
+- quiz and paper generation workflow
+- assignment grading and learning analysis workflow
+- student management workflow
+- reusable task templates and skill definitions
+
+### UI
+
+Path: `../deer-flow-ui`
+
+Branch: `feature/teacher-ui`
+
+Owns:
+
+- Chinese interface polish
+- workspace landing state
+- task entry points and quick actions
+- teacher-oriented copywriting
+- model selector simplification
+- visual layout and responsive checks
+
+## Operating Rules
+
+- Keep work scoped to the assigned worktree unless a cross-cutting change is intentional.
+- Keep `.env`, `config.yaml`, runtime state, dependency folders, and logs out of Git.
+- Before merging between worktrees, run at least `pnpm lint` and `pnpm typecheck` for frontend changes, and the relevant backend checks for backend changes.
+- Use `main` as the stable integration baseline until the project has a remote repository and formal branch policy.
