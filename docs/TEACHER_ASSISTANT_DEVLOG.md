@@ -21,6 +21,10 @@ This file records implementation progress, verification, and the next useful ste
   - `deer-flow-capabilities`
   - `deer-flow-ui`
 - Adopted mainline-first development with worktrees as backup isolation spaces.
+- Added task-specific context files for future focused Codex windows:
+  - `TASKS_FOUNDATION.md`
+  - `TASKS_CAPABILITIES.md`
+  - `TASKS_UI.md`
 
 ### Verification
 
@@ -37,6 +41,7 @@ This file records implementation progress, verification, and the next useful ste
 - Persistent checkpointer/store is not yet configured; thread list may be lost on server restart.
 - Many non-auth UI surfaces still use DeerFlow generic copy.
 - Worktrees exist, but normal work should continue in `deer-flow-src/main` unless isolation is intentionally needed.
+- Backup worktrees are clean and can be removed if the user explicitly requests cleanup.
 
 ### Next Step
 

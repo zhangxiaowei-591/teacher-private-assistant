@@ -61,6 +61,9 @@ New Codex windows should first read these docs instead of relying on a long chat
 - `docs/TEACHER_ASSISTANT_DECISIONS.md`
 - `docs/TEACHER_ASSISTANT_DEVLOG.md`
 - `docs/TEACHER_ASSISTANT_WORKTREE_PLAN.md`
+- `docs/TASKS_FOUNDATION.md`
+- `docs/TASKS_CAPABILITIES.md`
+- `docs/TASKS_UI.md`
 
 These documents are the lightweight project memory for handoff, review, and context recovery.
 
