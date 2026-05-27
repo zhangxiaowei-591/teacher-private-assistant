@@ -55,6 +55,29 @@ export function getMessageGroups(messages: Message[]): MessageGroup[] {
     return null;
   }
 
+  function groupForToolMessage(toolMessage: Message) {
+    if (toolMessage.type !== "tool" || !toolMessage.tool_call_id) {
+      return null;
+    }
+
+    for (let index = groups.length - 1; index >= 0; index -= 1) {
+      const group = groups[index];
+      if (
+        group?.messages.some(
+          (message) =>
+            message.type === "ai" &&
+            message.tool_calls?.some(
+              (toolCall) => toolCall.id === toolMessage.tool_call_id,
+            ),
+        )
+      ) {
+        return group;
+      }
+    }
+
+    return null;
+  }
+
   for (const message of messages) {
     if (isHiddenFromUIMessage(message)) {
       continue;
@@ -76,14 +99,9 @@ export function getMessageGroups(messages: Message[]): MessageGroup[] {
           messages: [message],
         });
       } else {
-        const open = lastOpenGroup();
+        const open = groupForToolMessage(message) ?? lastOpenGroup();
         if (open) {
           open.messages.push(message);
-        } else {
-          console.error(
-            "Unexpected tool message outside a processing group",
-            message,
-          );
         }
       }
       continue;
@@ -369,10 +387,15 @@ export function findToolCallResult(toolCallId: string, messages: Message[]) {
 }
 
 export function isHiddenFromUIMessage(message: Message) {
+  const text = extractTextFromMessage(message);
   return (
     message.additional_kwargs?.hide_from_ui === true ||
     (typeof message.name === "string" &&
-      HIDDEN_CONTROL_MESSAGE_NAMES.has(message.name))
+      HIDDEN_CONTROL_MESSAGE_NAMES.has(message.name)) ||
+    (message.type === "human" &&
+      (text.startsWith("请基于以下已确认信息生成教学设计") ||
+        text.startsWith("请基于以下已确认信息生成故事视频素材包") ||
+        text.startsWith("请基于以下已确认信息生成故事视频")))
   );
 }
 

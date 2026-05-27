@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "schema_version": "0.1.0",
+    "dataset_name": "K12 教材章节目录",
+    "textbook_id": "tb_556e320f9e93",
+    "stage": "小学",
+    "grade": "1年级",
+    "subject": "数学",
+    "textbook_version": "人教版",
+    "textbook_name": "数学 一年级下册",
+    "publisher": "人民教育出版社",
+    "chapter_count": 8,
+    "source_textbook_version": "人教版",
+    "source_textbook_name": "义务教育教科书·数学 一年级下册",
+    "match_status": "exact",
+    "match_confidence": "high",
+    "normalized_source_textbook_name": "数学 一年级下册",
+    "source_file": "source/K12教材章节明细表_更新版.xlsx"
+  },
+  "chapters": [
+    {
+      "chapter_id": "ch_cedb8231b01e",
+      "textbook_id": "tb_556e320f9e93",
+      "chapter_order": 1,
+      "chapter_title": "认识图形(二)",
+      "source_row": 39,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_e499547d4d19",
+      "textbook_id": "tb_556e320f9e93",
+      "chapter_order": 2,
+      "chapter_title": "20以内的退位减法",
+      "source_row": 40,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_0a038d5c587a",
+      "textbook_id": "tb_556e320f9e93",
+      "chapter_order": 3,
+      "chapter_title": "分类与整理",
+      "source_row": 41,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_59b7fa12aed7",
+      "textbook_id": "tb_556e320f9e93",
+      "chapter_order": 4,
+      "chapter_title": "100以内数的认识",
+      "source_row": 42,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_900973d27543",
+      "textbook_id": "tb_556e320f9e93",
+      "chapter_order": 5,
+      "chapter_title": "认识人民币",
+      "source_row": 43,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_b946f9d46f3c",
+      "textbook_id": "tb_556e320f9e93",
+      "chapter_order": 6,
+      "chapter_title": "100以内的加法和减法(一)",
+      "source_row": 44,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_c54e56b078b1",
+      "textbook_id": "tb_556e320f9e93",
+      "chapter_order": 7,
+      "chapter_title": "找规律",
+      "source_row": 45,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_77a7c3df19ce",
+      "textbook_id": "tb_556e320f9e93",
+      "chapter_order": 8,
+      "chapter_title": "总复习",
+      "source_row": 46,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    }
+  ]
+}

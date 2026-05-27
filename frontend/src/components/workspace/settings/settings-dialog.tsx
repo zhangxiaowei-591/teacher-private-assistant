@@ -2,6 +2,7 @@
 
 import {
   BellIcon,
+  ContactIcon,
   InfoIcon,
   BrainIcon,
   PaletteIcon,
@@ -23,6 +24,7 @@ import { AccountSettingsPage } from "@/components/workspace/settings/account-set
 import { AppearanceSettingsPage } from "@/components/workspace/settings/appearance-settings-page";
 import { MemorySettingsPage } from "@/components/workspace/settings/memory-settings-page";
 import { NotificationSettingsPage } from "@/components/workspace/settings/notification-settings-page";
+import { PersonalInfoSettingsPage } from "@/components/workspace/settings/personal-info-settings-page";
 import { SkillSettingsPage } from "@/components/workspace/settings/skill-settings-page";
 import { ToolSettingsPage } from "@/components/workspace/settings/tool-settings-page";
 import { useI18n } from "@/core/i18n/hooks";
@@ -30,6 +32,7 @@ import { cn } from "@/lib/utils";
 
 type SettingsSection =
   | "account"
+  | "personalInfo"
   | "appearance"
   | "memory"
   | "tools"
@@ -63,6 +66,11 @@ export function SettingsDialog(props: SettingsDialogProps) {
         icon: UserIcon,
       },
       {
+        id: "personalInfo",
+        label: t.settings.sections.personalInfo,
+        icon: ContactIcon,
+      },
+      {
         id: "appearance",
         label: t.settings.sections.appearance,
         icon: PaletteIcon,
@@ -83,6 +91,7 @@ export function SettingsDialog(props: SettingsDialogProps) {
     ],
     [
       t.settings.sections.account,
+      t.settings.sections.personalInfo,
       t.settings.sections.appearance,
       t.settings.sections.memory,
       t.settings.sections.tools,
@@ -134,6 +143,7 @@ export function SettingsDialog(props: SettingsDialogProps) {
           <ScrollArea className="h-full min-h-0 rounded-lg border">
             <div className="space-y-8 p-6">
               {activeSection === "account" && <AccountSettingsPage />}
+              {activeSection === "personalInfo" && <PersonalInfoSettingsPage />}
               {activeSection === "appearance" && <AppearanceSettingsPage />}
               {activeSection === "memory" && <MemorySettingsPage />}
               {activeSection === "tools" && <ToolSettingsPage />}

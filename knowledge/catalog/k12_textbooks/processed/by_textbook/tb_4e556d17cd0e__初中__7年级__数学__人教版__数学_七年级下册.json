@@ -1,0 +1,222 @@
+{
+  "metadata": {
+    "schema_version": "0.1.0",
+    "dataset_name": "K12 教材章节目录",
+    "textbook_id": "tb_4e556d17cd0e",
+    "stage": "初中",
+    "grade": "7年级",
+    "subject": "数学",
+    "textbook_version": "人教版",
+    "textbook_name": "数学 七年级下册",
+    "publisher": "人民教育出版社",
+    "chapter_count": 25,
+    "source_textbook_version": "人教版",
+    "source_textbook_name": "义务教育教科书·数学 七年级下册",
+    "match_status": "exact",
+    "match_confidence": "high",
+    "normalized_source_textbook_name": "数学 七年级下册",
+    "source_file": "source/K12教材章节明细表_更新版.xlsx"
+  },
+  "chapters": [
+    {
+      "chapter_id": "ch_fa0de3c8b410",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 1,
+      "chapter_title": "第五章 相交线与平行线",
+      "source_row": 158,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_41c0fc8f58c6",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 2,
+      "chapter_title": "5.1 相交线",
+      "source_row": 159,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_56d53bd50d16",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 3,
+      "chapter_title": "5.2 平行线及其判定",
+      "source_row": 160,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_0e8f51c50122",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 4,
+      "chapter_title": "5.3 平行线的性质",
+      "source_row": 161,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_404402825e27",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 5,
+      "chapter_title": "5.4 平移",
+      "source_row": 162,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_aec38bd4da40",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 6,
+      "chapter_title": "第六章 实数",
+      "source_row": 163,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_124e4a57a995",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 7,
+      "chapter_title": "6.1 平方根",
+      "source_row": 164,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_f75d2d6b5716",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 8,
+      "chapter_title": "6.2 立方根",
+      "source_row": 165,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_2e5ff4c9f9a1",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 9,
+      "chapter_title": "6.3 实数",
+      "source_row": 166,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_c3e77422bf70",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 10,
+      "chapter_title": "第七章 平面直角坐标系",
+      "source_row": 167,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_497683587104",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 11,
+      "chapter_title": "7.1 平面直角坐标系",
+      "source_row": 168,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_a1b09ead3715",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 12,
+      "chapter_title": "7.2 坐标方法的简单应用",
+      "source_row": 169,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_28dd37d534f9",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 13,
+      "chapter_title": "第八章 二元一次方程组",
+      "source_row": 170,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_50cf044f715d",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 14,
+      "chapter_title": "8.1 二元一次方程组",
+      "source_row": 171,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_d868bc5b8a76",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 15,
+      "chapter_title": "8.2 消元——解二元一次方程组",
+      "source_row": 172,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_e8d8afefff35",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 16,
+      "chapter_title": "8.3 实际问题与二元一次方程组",
+      "source_row": 173,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_a9534a88881b",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 17,
+      "chapter_title": "8.4 三元一次方程组的解法",
+      "source_row": 174,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_02911ec51822",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 18,
+      "chapter_title": "第九章 不等式与不等式组",
+      "source_row": 175,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_45b1f03e49d9",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 19,
+      "chapter_title": "9.1 不等式",
+      "source_row": 176,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_4413adc4a843",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 20,
+      "chapter_title": "9.2 一元一次不等式",
+      "source_row": 177,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_c828e1bfb223",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 21,
+      "chapter_title": "9.3 一元一次不等式组",
+      "source_row": 178,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_cb01b2391c11",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 22,
+      "chapter_title": "第十章 数据的收集、整理与描述",
+      "source_row": 179,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_e97e70f32f91",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 23,
+      "chapter_title": "10.1 统计调查",
+      "source_row": 180,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_a0351d5c1ec9",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 24,
+      "chapter_title": "10.2 直方图",
+      "source_row": 181,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_1c738c57cacb",
+      "textbook_id": "tb_4e556d17cd0e",
+      "chapter_order": 25,
+      "chapter_title": "10.3 课题学习 从数据谈节水",
+      "source_row": 182,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    }
+  ]
+}

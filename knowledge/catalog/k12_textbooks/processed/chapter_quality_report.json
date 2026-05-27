@@ -1,0 +1,28 @@
+{
+  "row_count": 423,
+  "textbook_count": 25,
+  "per_textbook_file_count": 25,
+  "match_status_counts": {
+    "version_alias": 1,
+    "exact": 24
+  },
+  "unmatched_textbooks": [],
+  "needs_review_textbooks": [],
+  "accepted_alias_textbooks": [
+    {
+      "textbook_id": "tb_ff551c248c6a",
+      "stage": "小学",
+      "grade": "1年级",
+      "subject": "语文",
+      "textbook_version": "统编版",
+      "textbook_name": "语文 一年级上册",
+      "publisher": "人民教育出版社",
+      "chapter_count": 28,
+      "chapter_file": "processed/by_textbook/tb_ff551c248c6a__小学__1年级__语文__统编版__语文_一年级上册.json",
+      "source_textbook_version": "人教版",
+      "source_textbook_name": "义务教育教科书·语文 一年级上册",
+      "match_status": "version_alias",
+      "match_confidence": "high"
+    }
+  ]
+}

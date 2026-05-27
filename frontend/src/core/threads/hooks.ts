@@ -135,7 +135,7 @@ function getMessagesAfterBaseline(
   });
 }
 
-function getStreamErrorMessage(error: unknown): string {
+function normalizeErrorText(error: unknown): string {
   if (typeof error === "string" && error.trim()) {
     return error;
   }
@@ -156,6 +156,51 @@ function getStreamErrorMessage(error: unknown): string {
     }
   }
   return "Request failed.";
+}
+
+export function getStreamErrorMessage(error: unknown): string {
+  const message = normalizeErrorText(error);
+  const lowered = message.toLowerCase();
+
+  if (
+    lowered.includes("data_inspection_failed") ||
+    lowered.includes("datainspectionfailed") ||
+    lowered.includes("input text data may contain inappropriate content")
+  ) {
+    return "模型服务的内容安全检查拒绝了这次请求。已生成的内容不会丢失，请缩小输出范围、分批继续，或删除可能触发审核的教材原文/长篇内容后重试。";
+  }
+
+  if (
+    lowered.includes("insufficient_quota") ||
+    lowered.includes("quota") ||
+    lowered.includes("billing") ||
+    message.includes("余额不足") ||
+    message.includes("额度不足")
+  ) {
+    return "当前模型账号额度或计费状态不可用，请检查模型服务账号后再继续。";
+  }
+
+  if (
+    lowered.includes("invalid api key") ||
+    lowered.includes("invalid_api_key") ||
+    lowered.includes("unauthorized") ||
+    lowered.includes("authentication") ||
+    lowered.includes("forbidden")
+  ) {
+    return "当前模型服务认证失败，请检查模型 API Key 或访问权限后重试。";
+  }
+
+  if (
+    lowered.includes("server busy") ||
+    lowered.includes("rate limit") ||
+    lowered.includes("overloaded") ||
+    message.includes("服务繁忙") ||
+    message.includes("负载较高")
+  ) {
+    return "模型服务暂时繁忙，请稍后继续，或缩小本次生成范围后重试。";
+  }
+
+  return message;
 }
 
 export function useThreadStream({

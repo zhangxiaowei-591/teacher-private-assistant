@@ -1,0 +1,94 @@
+{
+  "metadata": {
+    "schema_version": "0.1.0",
+    "dataset_name": "K12 教材章节目录",
+    "textbook_id": "tb_65905fb9ae77",
+    "stage": "小学",
+    "grade": "1年级",
+    "subject": "数学",
+    "textbook_version": "人教版",
+    "textbook_name": "数学 一年级上册",
+    "publisher": "人民教育出版社",
+    "chapter_count": 9,
+    "source_textbook_version": "人教版",
+    "source_textbook_name": "义务教育教科书·数学 一年级上册",
+    "match_status": "exact",
+    "match_confidence": "high",
+    "normalized_source_textbook_name": "数学 一年级上册",
+    "source_file": "source/K12教材章节明细表_更新版.xlsx"
+  },
+  "chapters": [
+    {
+      "chapter_id": "ch_4f1a20086e4c",
+      "textbook_id": "tb_65905fb9ae77",
+      "chapter_order": 1,
+      "chapter_title": "准备课",
+      "source_row": 30,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_9d422bbdf767",
+      "textbook_id": "tb_65905fb9ae77",
+      "chapter_order": 2,
+      "chapter_title": "位置",
+      "source_row": 31,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_6c5d3cc1d691",
+      "textbook_id": "tb_65905fb9ae77",
+      "chapter_order": 3,
+      "chapter_title": "1~5的认识和加减法",
+      "source_row": 32,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_c8b1187fa05b",
+      "textbook_id": "tb_65905fb9ae77",
+      "chapter_order": 4,
+      "chapter_title": "认识图形(一)",
+      "source_row": 33,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_dba3ff6296bc",
+      "textbook_id": "tb_65905fb9ae77",
+      "chapter_order": 5,
+      "chapter_title": "6~10的认识和加减法",
+      "source_row": 34,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_29e14606f244",
+      "textbook_id": "tb_65905fb9ae77",
+      "chapter_order": 6,
+      "chapter_title": "11~20各数的认识",
+      "source_row": 35,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_40036ef17e8b",
+      "textbook_id": "tb_65905fb9ae77",
+      "chapter_order": 7,
+      "chapter_title": "认识钟表",
+      "source_row": 36,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_b8b226b6e377",
+      "textbook_id": "tb_65905fb9ae77",
+      "chapter_order": 8,
+      "chapter_title": "20以内的进位加法",
+      "source_row": 37,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_36cec5f9703d",
+      "textbook_id": "tb_65905fb9ae77",
+      "chapter_order": 9,
+      "chapter_title": "总复习",
+      "source_row": 38,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    }
+  ]
+}

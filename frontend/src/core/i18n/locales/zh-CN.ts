@@ -48,6 +48,7 @@ export const zhCN: Translations = {
     import: "导入",
     export: "导出",
     exportAsMarkdown: "导出为 Markdown",
+    exportAsWord: "导出为 Word 文档",
     exportAsJSON: "导出为 JSON",
     exportSuccess: "对话已导出",
   },
@@ -60,9 +61,9 @@ export const zhCN: Translations = {
 
   // Welcome
   welcome: {
-    greeting: "你好，我是你的教师私人助理",
-    description:
-      "我可以帮你快速完成课件与教案、出题组卷、作业批改与学情分析、\n学生管理与家校沟通等高频教学工作。你可以从下方任务入口开始，\n也可以直接描述教学场景、学生情况和期望产出。",
+    greeting: "Hi，我是你的专属私人助理",
+    description: "",
+    digitalHumanHint: "选择一个教学任务，我会先帮你补齐关键信息",
 
     createYourOwnSkill: "创建你自己的 Agent SKill",
     createYourOwnSkillDescription:
@@ -113,31 +114,55 @@ export const zhCN: Translations = {
     followupConfirmReplace: "替换并发送",
     suggestions: [
       {
-        suggestion: "课件/教案",
+        suggestion: "教学设计",
+        description: "按学科、教材、章节和输出范围，生成教案、学案和作业设计。",
+        meta: "备课",
         prompt:
-          "请帮我设计一份[学段/年级/学科/课题]的教学方案，并输出：教学目标、重难点、课堂流程、板书设计、课件大纲、课堂提问、练习设计和课后作业。请先指出还需要我补充哪些关键信息。",
+          "请生成一份教学设计。请先确认：学段学科、教材版本、教材、章节、课时、输出范围、学情基础、更多要求和教学目标侧重；确认后再生成对应的教案、学案或作业设计。",
         icon: BookOpenIcon,
       },
       {
+        suggestion: "故事视频",
+        description:
+          "把课文背景、英语绘本或知识点故事转成分镜、旁白、字幕和视频素材包。",
+        meta: "素材",
+        prompt:
+          "请帮我生成一个故事视频素材包。只需要先确认：主题内容、时长、面向对象；其他如视频类型、用途、画幅、风格、配音字幕和输出范围，请根据内容自动判断，必要时再问一个最关键的问题。确认后先生成分镜脚本、角色设定、图片/视频提示词、旁白字幕和课堂配套问题，不默认生成真实视频文件。",
+        icon: VideoIcon,
+      },
+      {
         suggestion: "出题组卷",
+        description: "按考点、题型和难度组织试题，带答案解析与考点表。",
+        meta: "测评",
         prompt:
           "请围绕[学段/年级/学科/知识点/考试场景]帮我出一套试题，并输出：命题目标、题型结构、试题、参考答案、解析、难度分布和考点对应表。请先询问我缺少的约束条件。",
         icon: FileQuestionIcon,
       },
       {
         suggestion: "批改分析",
+        description:
+          "整理共性问题、典型错误和分层讲评建议，适合上传答案或成绩。",
+        meta: "诊断",
         prompt:
           "请帮我分析[作业/试卷/学生答案/成绩数据]，输出：共性问题、典型错误、知识点掌握情况、分层辅导建议、讲评课流程和给学生的反馈话术。请先告诉我需要上传或补充哪些材料。",
         icon: ClipboardCheckIcon,
       },
       {
         suggestion: "学生管理",
+        description: "把班级事务、家校沟通和个别支持转成行动清单与可用话术。",
+        meta: "沟通",
         prompt:
           "请帮我处理[学生管理/班级沟通/家校沟通/个别学生支持]场景，输出：情况判断、沟通策略、行动清单、风险提醒和可直接使用的话术。请先问我必要的背景信息。",
         icon: UsersIcon,
       },
     ],
     suggestionsCreate: [
+      {
+        suggestion: "教学灵感",
+        prompt:
+          "请基于一线教师的真实工作，给我 3 个今天可以立刻使用的教学改进灵感，并说明适用场景、准备材料和预期效果。",
+        icon: SparklesIcon,
+      },
       {
         suggestion: "网页",
         prompt: "生成一个关于[主题]的网页",
@@ -248,7 +273,7 @@ export const zhCN: Translations = {
 
   // Page titles (document title)
   pages: {
-    appName: "DeerFlow",
+    appName: "教师私人助理",
     chats: "对话",
     newChat: "新对话",
     untitled: "未命名",
@@ -341,6 +366,7 @@ export const zhCN: Translations = {
     description: "根据你的偏好调整 DeerFlow 的界面和行为。",
     sections: {
       account: "账号",
+      personalInfo: "个人信息",
       appearance: "外观",
       memory: "记忆",
       tools: "工具",

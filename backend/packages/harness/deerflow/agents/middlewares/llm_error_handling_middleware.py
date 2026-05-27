@@ -61,6 +61,13 @@ _AUTH_PATTERNS = (
     "无权",
     "未授权",
 )
+_DATA_INSPECTION_PATTERNS = (
+    "data_inspection_failed",
+    "datainspectionfailed",
+    "input text data may contain inappropriate content",
+    "内容安全",
+    "内容审核",
+)
 
 
 class LLMErrorHandlingMiddleware(AgentMiddleware[AgentState]):
@@ -145,6 +152,8 @@ class LLMErrorHandlingMiddleware(AgentMiddleware[AgentState]):
             return False, "quota"
         if _matches_any(lowered, _AUTH_PATTERNS):
             return False, "auth"
+        if _matches_any(lowered, _DATA_INSPECTION_PATTERNS) or _matches_any(str(error_code).lower(), _DATA_INSPECTION_PATTERNS):
+            return False, "data_inspection"
 
         exc_name = exc.__class__.__name__
         if exc_name in {
@@ -183,6 +192,8 @@ class LLMErrorHandlingMiddleware(AgentMiddleware[AgentState]):
             return "The configured LLM provider rejected the request because the account is out of quota, billing is unavailable, or usage is restricted. Please fix the provider account and try again."
         if reason == "auth":
             return "The configured LLM provider rejected the request because authentication or access is invalid. Please check the provider credentials and try again."
+        if reason == "data_inspection":
+            return "模型服务的内容安全检查拒绝了这次请求。前面已经生成和展示的步骤不会丢失；请缩小输出范围、分批继续，或删去可能触发审核的教材原文/长篇内容后重试。"
         if reason in {"busy", "transient"}:
             return "The configured LLM provider is temporarily unavailable after multiple retries. Please wait a moment and continue the conversation."
         return f"LLM request failed: {detail}"

@@ -1,0 +1,142 @@
+{
+  "metadata": {
+    "schema_version": "0.1.0",
+    "dataset_name": "K12 教材章节目录",
+    "textbook_id": "tb_30cb39c0088e",
+    "stage": "初中",
+    "grade": "9年级",
+    "subject": "数学",
+    "textbook_version": "人教版",
+    "textbook_name": "数学 九年级下册",
+    "publisher": "人民教育出版社",
+    "chapter_count": 15,
+    "source_textbook_version": "人教版",
+    "source_textbook_name": "义务教育教科书·数学 九年级下册",
+    "match_status": "exact",
+    "match_confidence": "high",
+    "normalized_source_textbook_name": "数学 九年级下册",
+    "source_file": "source/K12教材章节明细表_更新版.xlsx"
+  },
+  "chapters": [
+    {
+      "chapter_id": "ch_300c8e176dd8",
+      "textbook_id": "tb_30cb39c0088e",
+      "chapter_order": 1,
+      "chapter_title": "第二十六章 二次函数",
+      "source_row": 243,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_dbeccd217782",
+      "textbook_id": "tb_30cb39c0088e",
+      "chapter_order": 2,
+      "chapter_title": "26.1 二次函数及其图象",
+      "source_row": 244,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_aabc5a2e675f",
+      "textbook_id": "tb_30cb39c0088e",
+      "chapter_order": 3,
+      "chapter_title": "26.2 用函数观点看一元二次方程",
+      "source_row": 245,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_0f23078cb4c9",
+      "textbook_id": "tb_30cb39c0088e",
+      "chapter_order": 4,
+      "chapter_title": "26.3 实际问题与二次函数",
+      "source_row": 246,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_d9f9731094fd",
+      "textbook_id": "tb_30cb39c0088e",
+      "chapter_order": 5,
+      "chapter_title": "第二十七章 相似",
+      "source_row": 247,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_12d5fec2fd83",
+      "textbook_id": "tb_30cb39c0088e",
+      "chapter_order": 6,
+      "chapter_title": "27.1 图形的相似",
+      "source_row": 248,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_0e6f7b4bb500",
+      "textbook_id": "tb_30cb39c0088e",
+      "chapter_order": 7,
+      "chapter_title": "27.2 相似三角形",
+      "source_row": 249,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_ebecfa83319f",
+      "textbook_id": "tb_30cb39c0088e",
+      "chapter_order": 8,
+      "chapter_title": "27.3 位似",
+      "source_row": 250,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_b3d37b6a58e1",
+      "textbook_id": "tb_30cb39c0088e",
+      "chapter_order": 9,
+      "chapter_title": "第二十八章 锐角三角函数",
+      "source_row": 251,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_93e51365b89c",
+      "textbook_id": "tb_30cb39c0088e",
+      "chapter_order": 10,
+      "chapter_title": "28.1 锐角三角函数",
+      "source_row": 252,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_2e9458347899",
+      "textbook_id": "tb_30cb39c0088e",
+      "chapter_order": 11,
+      "chapter_title": "28.2 解直角三角形",
+      "source_row": 253,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_40a66df898ab",
+      "textbook_id": "tb_30cb39c0088e",
+      "chapter_order": 12,
+      "chapter_title": "第二十九章 投影与视图",
+      "source_row": 254,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_ce35e86509c3",
+      "textbook_id": "tb_30cb39c0088e",
+      "chapter_order": 13,
+      "chapter_title": "29.1 投影",
+      "source_row": 255,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_9388e953b23b",
+      "textbook_id": "tb_30cb39c0088e",
+      "chapter_order": 14,
+      "chapter_title": "29.2 三视图",
+      "source_row": 256,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_cfac8587972f",
+      "textbook_id": "tb_30cb39c0088e",
+      "chapter_order": 15,
+      "chapter_title": "29.3 课题学习 制作立体模型",
+      "source_row": 257,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    }
+  ]
+}

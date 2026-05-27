@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "schema_version": "0.1.0",
+    "dataset_name": "K12 教材章节目录",
+    "textbook_id": "tb_847eda122ddb",
+    "stage": "小学",
+    "grade": "4年级",
+    "subject": "数学",
+    "textbook_version": "人教版",
+    "textbook_name": "数学 四年级下册",
+    "publisher": "人民教育出版社",
+    "chapter_count": 10,
+    "source_textbook_version": "人教版",
+    "source_textbook_name": "义务教育教科书·数学 四年级下册",
+    "match_status": "exact",
+    "match_confidence": "high",
+    "normalized_source_textbook_name": "数学 四年级下册",
+    "source_file": "source/K12教材章节明细表_更新版.xlsx"
+  },
+  "chapters": [
+    {
+      "chapter_id": "ch_6f15ff81ddb8",
+      "textbook_id": "tb_847eda122ddb",
+      "chapter_order": 1,
+      "chapter_title": "四则运算",
+      "source_row": 94,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_1ac5f712fe91",
+      "textbook_id": "tb_847eda122ddb",
+      "chapter_order": 2,
+      "chapter_title": "观察物体（二）",
+      "source_row": 95,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_6f5acf595b89",
+      "textbook_id": "tb_847eda122ddb",
+      "chapter_order": 3,
+      "chapter_title": "运算定律",
+      "source_row": 96,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_0243235a245b",
+      "textbook_id": "tb_847eda122ddb",
+      "chapter_order": 4,
+      "chapter_title": "小数的意义和性质",
+      "source_row": 97,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_7bff7d0662f0",
+      "textbook_id": "tb_847eda122ddb",
+      "chapter_order": 5,
+      "chapter_title": "三角形",
+      "source_row": 98,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_5b4e7a4392fa",
+      "textbook_id": "tb_847eda122ddb",
+      "chapter_order": 6,
+      "chapter_title": "小数的加法和减法",
+      "source_row": 99,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_1e29d9023907",
+      "textbook_id": "tb_847eda122ddb",
+      "chapter_order": 7,
+      "chapter_title": "图形的运动（二）",
+      "source_row": 100,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_e0023547f0cd",
+      "textbook_id": "tb_847eda122ddb",
+      "chapter_order": 8,
+      "chapter_title": "平均数与条形统计图",
+      "source_row": 101,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_5c8eddd5c89a",
+      "textbook_id": "tb_847eda122ddb",
+      "chapter_order": 9,
+      "chapter_title": "数学广角—鸡兔同笼",
+      "source_row": 102,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_a1d5196a28b9",
+      "textbook_id": "tb_847eda122ddb",
+      "chapter_order": 10,
+      "chapter_title": "总复习",
+      "source_row": 103,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    }
+  ]
+}

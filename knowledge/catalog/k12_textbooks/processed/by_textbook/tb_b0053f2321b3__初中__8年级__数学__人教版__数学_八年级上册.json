@@ -1,0 +1,190 @@
+{
+  "metadata": {
+    "schema_version": "0.1.0",
+    "dataset_name": "K12 教材章节目录",
+    "textbook_id": "tb_b0053f2321b3",
+    "stage": "初中",
+    "grade": "8年级",
+    "subject": "数学",
+    "textbook_version": "人教版",
+    "textbook_name": "数学 八年级上册",
+    "publisher": "人民教育出版社",
+    "chapter_count": 21,
+    "source_textbook_version": "人教版",
+    "source_textbook_name": "义务教育教科书·数学 八年级上册",
+    "match_status": "exact",
+    "match_confidence": "high",
+    "normalized_source_textbook_name": "数学 八年级上册",
+    "source_file": "source/K12教材章节明细表_更新版.xlsx"
+  },
+  "chapters": [
+    {
+      "chapter_id": "ch_2cdacc44e126",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 1,
+      "chapter_title": "第十一章 三角形",
+      "source_row": 183,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_b0403cc8be0f",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 2,
+      "chapter_title": "11.1 与三角形有关的线段",
+      "source_row": 184,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_be665240236c",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 3,
+      "chapter_title": "11.2 与三角形有关的角",
+      "source_row": 185,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_f27e515b97f4",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 4,
+      "chapter_title": "11.3 多边形及其内角和",
+      "source_row": 186,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_11428815aad8",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 5,
+      "chapter_title": "第十二章 全等三角形",
+      "source_row": 187,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_4ceb1f6fed11",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 6,
+      "chapter_title": "12.1 全等三角形",
+      "source_row": 188,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_0fc36b16da6d",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 7,
+      "chapter_title": "12.2 三角形全等的判定",
+      "source_row": 189,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_35d32f4d1460",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 8,
+      "chapter_title": "12.3 角的平分线的性质",
+      "source_row": 190,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_bf6a33ac7dab",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 9,
+      "chapter_title": "第十三章 轴对称",
+      "source_row": 191,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_8d01d19c2a39",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 10,
+      "chapter_title": "13.1 轴对称",
+      "source_row": 192,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_6d122cae79f6",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 11,
+      "chapter_title": "13.2 画轴对称图形",
+      "source_row": 193,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_45ddcfc2e0da",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 12,
+      "chapter_title": "13.3 等腰三角形",
+      "source_row": 194,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_1a287279be2b",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 13,
+      "chapter_title": "13.4 课题学习 最短路径问题",
+      "source_row": 195,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_5c5b7bf0f68c",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 14,
+      "chapter_title": "第十四章 整式的乘法与因式分解",
+      "source_row": 196,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_151376a54297",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 15,
+      "chapter_title": "14.1 整式的乘法",
+      "source_row": 197,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_96bac6cc287b",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 16,
+      "chapter_title": "14.2 乘法公式",
+      "source_row": 198,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_822075eef9af",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 17,
+      "chapter_title": "14.3 因式分解",
+      "source_row": 199,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_700ae9905392",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 18,
+      "chapter_title": "第十五章 分式",
+      "source_row": 200,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_6555b2cc6a2d",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 19,
+      "chapter_title": "15.1 分式",
+      "source_row": 201,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_6bf31f156a74",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 20,
+      "chapter_title": "15.2 分式的运算",
+      "source_row": 202,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_b409d9c0091a",
+      "textbook_id": "tb_b0053f2321b3",
+      "chapter_order": 21,
+      "chapter_title": "15.3 分式方程",
+      "source_row": 203,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    }
+  ]
+}

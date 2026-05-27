@@ -44,10 +44,18 @@ import {
   type FileInMessage,
 } from "@/core/messages/utils";
 import { useRehypeSplitWordsIntoSpans } from "@/core/rehype";
+import {
+  containsStoryVideoFormMarker,
+  containsTeachingDesignFormMarker,
+  stripStoryVideoControlMarkers,
+  stripTeachingDesignControlMarkers,
+} from "@/core/scenarios";
 import { humanMessagePlugins } from "@/core/streamdown";
 import { cn } from "@/lib/utils";
 
 import { CopyButton } from "../copy-button";
+import { StoryVideoForm } from "../story-video-form";
+import { TeachingDesignForm } from "../teaching-design-form";
 
 import { MarkdownContent } from "./markdown-content";
 
@@ -126,6 +134,8 @@ export function MessageListItem({
   runId,
   threadId,
   showCopyButton = true,
+  onStoryVideoConfirm,
+  onTeachingDesignConfirm,
 }: {
   className?: string;
   message: Message;
@@ -134,6 +144,8 @@ export function MessageListItem({
   feedback?: FeedbackData | null;
   runId?: string;
   showCopyButton?: boolean;
+  onStoryVideoConfirm?: (prompt: string) => void;
+  onTeachingDesignConfirm?: (prompt: string) => void;
 }) {
   const isHuman = message.type === "human";
   return (
@@ -146,6 +158,8 @@ export function MessageListItem({
         message={message}
         isLoading={isLoading}
         threadId={threadId}
+        onStoryVideoConfirm={onStoryVideoConfirm}
+        onTeachingDesignConfirm={onTeachingDesignConfirm}
       />
       {!isLoading && showCopyButton && (
         <MessageToolbar
@@ -213,11 +227,15 @@ function MessageContent_({
   message,
   isLoading = false,
   threadId,
+  onStoryVideoConfirm,
+  onTeachingDesignConfirm,
 }: {
   className?: string;
   message: Message;
   isLoading?: boolean;
   threadId: string;
+  onStoryVideoConfirm?: (prompt: string) => void;
+  onTeachingDesignConfirm?: (prompt: string) => void;
 }) {
   const rehypePlugins = useRehypeSplitWordsIntoSpans(isLoading);
   const isHuman = message.type === "human";
@@ -261,10 +279,35 @@ function MessageContent_({
 
   const contentToDisplay = useMemo(() => {
     if (isHuman) {
-      return rawContent ? stripUploadedFilesTag(rawContent) : "";
+      return rawContent
+        ? stripStoryVideoControlMarkers(
+            stripTeachingDesignControlMarkers(stripUploadedFilesTag(rawContent)),
+          )
+        : "";
     }
-    return rawContent ?? "";
+    return rawContent
+      ? stripStoryVideoControlMarkers(stripTeachingDesignControlMarkers(rawContent))
+      : "";
   }, [rawContent, isHuman]);
+  const showStoryVideoForm =
+    !isHuman &&
+    Boolean(rawContent) &&
+    containsStoryVideoFormMarker(rawContent) &&
+    Boolean(onStoryVideoConfirm);
+  const showTeachingDesignForm =
+    !isHuman &&
+    Boolean(rawContent) &&
+    containsTeachingDesignFormMarker(rawContent) &&
+    Boolean(onTeachingDesignConfirm);
+  const teachingDesignInitialRequest =
+    typeof message.additional_kwargs?.teaching_design_initial_request ===
+    "string"
+      ? message.additional_kwargs.teaching_design_initial_request
+      : undefined;
+  const storyVideoInitialRequest =
+    typeof message.additional_kwargs?.story_video_initial_request === "string"
+      ? message.additional_kwargs.story_video_initial_request
+      : undefined;
 
   const filesList =
     files && files.length > 0 ? (
@@ -332,6 +375,20 @@ function MessageContent_({
         className="my-3"
         components={components}
       />
+      {showTeachingDesignForm && onTeachingDesignConfirm && (
+        <TeachingDesignForm
+          className="my-4 max-w-3xl"
+          initialRequest={teachingDesignInitialRequest}
+          onConfirm={onTeachingDesignConfirm}
+        />
+      )}
+      {showStoryVideoForm && onStoryVideoConfirm && (
+        <StoryVideoForm
+          className="my-4 max-w-3xl"
+          initialRequest={storyVideoInitialRequest}
+          onConfirm={onStoryVideoConfirm}
+        />
+      )}
     </AIElementMessageContent>
   );
 }

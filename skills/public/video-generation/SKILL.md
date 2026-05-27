@@ -9,11 +9,24 @@ description: Use this skill when the user requests to generate, create, or imagi
 
 This skill generates high-quality videos using structured prompts and a Python script. The workflow includes creating JSON-formatted prompts and executing video generation with optional reference image.
 
+The script supports multiple providers. Use environment variables instead of hardcoding secrets:
+
+```bash
+VIDEO_GENERATION_PROVIDER=dashscope_vidu
+DASHSCOPE_API_KEY=...
+DASHSCOPE_VIDEO_BASE_URL=https://dashscope.aliyuncs.com/api/v1
+DASHSCOPE_VIDEO_MODEL=vidu/viduq3-turbo_text2video
+```
+
+`dashscope_vidu` uses Alibaba Cloud Model Studio/DashScope's dedicated asynchronous video API. It is not OpenAI-compatible and must not be called through `/compatible-mode/v1`.
+
 ## Core Capabilities
 
 - Create structured JSON prompts for AIGC video generation
 - Support reference image as guidance or the first/last frame of the video
 - Generate videos through automated Python script execution
+- Support provider switching through `VIDEO_GENERATION_PROVIDER`
+- Support DashScope Vidu text-to-video through asynchronous task polling
 
 ## Workflow
 
@@ -45,6 +58,9 @@ python /mnt/skills/public/video-generation/scripts/generate.py \
   --prompt-file /mnt/user-data/workspace/prompt-file.json \
   --reference-images /path/to/ref1.jpg \
   --output-file /mnt/user-data/outputs/generated-video.mp4 \
+  --provider dashscope_vidu \
+  --model vidu/viduq3-turbo_text2video \
+  --duration 5 \
   --aspect-ratio 16:9
 ```
 
@@ -54,9 +70,53 @@ Parameters:
 - `--reference-images`: Absolute paths to reference image (optional)
 - `--output-file`: Absolute path to output image file (required)
 - `--aspect-ratio`: Aspect ratio of the generated image (optional, default: 16:9)
+- `--provider`: Video provider. Supported values: `dashscope_vidu`, `gemini_veo`
+- `--model`: Provider model name. For DashScope Vidu, use values such as `vidu/viduq3-turbo_text2video`
+- `--duration`: DashScope video duration in seconds
+- `--resolution`: DashScope video resolution, default `540P`
+- `--size`: DashScope video size, default `1024*576`
 
 [!NOTE]
 Do NOT read the python file, instead just call it with the parameters.
+
+## Provider Configuration
+
+### DashScope Vidu
+
+Use this provider for Alibaba Cloud Bailian/Vidu text-to-video generation.
+
+Required environment variables:
+
+- `DASHSCOPE_API_KEY`
+
+Recommended environment variables:
+
+- `VIDEO_GENERATION_PROVIDER=dashscope_vidu`
+- `DASHSCOPE_VIDEO_BASE_URL=https://dashscope.aliyuncs.com/api/v1`
+- `DASHSCOPE_VIDEO_MODEL=vidu/viduq3-turbo_text2video`
+
+The script creates an asynchronous task through:
+
+```text
+POST https://dashscope.aliyuncs.com/api/v1/services/aigc/video-generation/video-synthesis
+```
+
+Then polls:
+
+```text
+GET https://dashscope.aliyuncs.com/api/v1/tasks/{task_id}
+```
+
+When the task succeeds, the script downloads the returned video URL to `--output-file`.
+
+### Gemini/Veo
+
+The previous Gemini/Veo path remains available with:
+
+```bash
+VIDEO_GENERATION_PROVIDER=gemini_veo
+GEMINI_API_KEY=...
+```
 
 ## Video Generation Example
 

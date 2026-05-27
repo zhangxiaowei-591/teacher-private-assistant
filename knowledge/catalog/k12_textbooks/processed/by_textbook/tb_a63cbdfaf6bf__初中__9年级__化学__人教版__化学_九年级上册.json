@@ -1,0 +1,278 @@
+{
+  "metadata": {
+    "schema_version": "0.1.0",
+    "dataset_name": "K12 教材章节目录",
+    "textbook_id": "tb_a63cbdfaf6bf",
+    "stage": "初中",
+    "grade": "9年级",
+    "subject": "化学",
+    "textbook_version": "人教版",
+    "textbook_name": "化学 九年级上册",
+    "publisher": "人民教育出版社",
+    "chapter_count": 32,
+    "source_textbook_version": "人教版",
+    "source_textbook_name": "义务教育教科书·化学 九年级上册",
+    "match_status": "exact",
+    "match_confidence": "high",
+    "normalized_source_textbook_name": "化学 九年级上册",
+    "source_file": "source/K12教材章节明细表_更新版.xlsx"
+  },
+  "chapters": [
+    {
+      "chapter_id": "ch_f30170e84241",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 1,
+      "chapter_title": "绪言 化学使世界变得更加绚丽多彩",
+      "source_row": 258,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_eee9064b10b5",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 2,
+      "chapter_title": "第一单元 走进化学世界",
+      "source_row": 259,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_7e41318f93dc",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 3,
+      "chapter_title": "课题1 物质的变化和性质",
+      "source_row": 260,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_f91337dba57e",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 4,
+      "chapter_title": "课题2 化学是一门以实验为基础的科学",
+      "source_row": 261,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_2a7c6fd088b9",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 5,
+      "chapter_title": "课题3 走进化学实验室",
+      "source_row": 262,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_16b8cf603ffa",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 6,
+      "chapter_title": "第二单元 我们周围的空气",
+      "source_row": 263,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_ce8a8544c0e3",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 7,
+      "chapter_title": "课题1 空气",
+      "source_row": 264,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_a759cee28c1d",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 8,
+      "chapter_title": "课题2 氧气",
+      "source_row": 265,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_86dfbbed4139",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 9,
+      "chapter_title": "课题3 制取氧气",
+      "source_row": 266,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_bdd5b0351d5c",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 10,
+      "chapter_title": "实验活动1 氧气的实验室制取与性质",
+      "source_row": 267,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_328a5d537fb6",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 11,
+      "chapter_title": "第三单元 物质构成的奥秘",
+      "source_row": 268,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_f94f3bd633e0",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 12,
+      "chapter_title": "课题1 分子和原子",
+      "source_row": 269,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_bfdb449d562c",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 13,
+      "chapter_title": "课题2 原子的结构",
+      "source_row": 270,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_1619c1f1af9f",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 14,
+      "chapter_title": "课题3 元素",
+      "source_row": 271,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_33ec06fcff3b",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 15,
+      "chapter_title": "第四单元 自然界的水",
+      "source_row": 272,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_f3b79098d985",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 16,
+      "chapter_title": "课题1 爱护水资源",
+      "source_row": 273,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_748579c14165",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 17,
+      "chapter_title": "课题2 水的净化",
+      "source_row": 274,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_7844a75002ff",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 18,
+      "chapter_title": "课题3 水的组成",
+      "source_row": 275,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_2e2d04fd02cd",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 19,
+      "chapter_title": "课题4 化学式与化合价",
+      "source_row": 276,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_d5e3509c2392",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 20,
+      "chapter_title": "第五单元 化学方程式",
+      "source_row": 277,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_8e7c50c0f3aa",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 21,
+      "chapter_title": "课题1 质量守恒定律",
+      "source_row": 278,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_a501f8bdd164",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 22,
+      "chapter_title": "课题2 如何正确书写化学方程式",
+      "source_row": 279,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_cb56c361ecf1",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 23,
+      "chapter_title": "课题3 利用化学方程式的简单计算",
+      "source_row": 280,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_65b3a3f0518c",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 24,
+      "chapter_title": "第六单元 碳和碳的氧化物",
+      "source_row": 281,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_42f514710127",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 25,
+      "chapter_title": "课题1 金刚石、石墨和C60",
+      "source_row": 282,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_84b5f36f5f8c",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 26,
+      "chapter_title": "课题2 二氧化碳制取的研究",
+      "source_row": 283,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_910a8c6062e4",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 27,
+      "chapter_title": "课题3 二氧化碳和一氧化碳",
+      "source_row": 284,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_2933c4383e45",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 28,
+      "chapter_title": "实验活动2 二氧化碳的实验室制取与性质",
+      "source_row": 285,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_0927f2db7f39",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 29,
+      "chapter_title": "第七单元 燃料及其利用",
+      "source_row": 286,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_95469cc9fbb6",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 30,
+      "chapter_title": "课题1 燃烧和灭火",
+      "source_row": 287,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_bce666fa68ce",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 31,
+      "chapter_title": "课题2 燃料的合理利用与开发",
+      "source_row": 288,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_a42b8f4736da",
+      "textbook_id": "tb_a63cbdfaf6bf",
+      "chapter_order": 32,
+      "chapter_title": "实验活动3 燃烧的条件",
+      "source_row": 289,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    }
+  ]
+}

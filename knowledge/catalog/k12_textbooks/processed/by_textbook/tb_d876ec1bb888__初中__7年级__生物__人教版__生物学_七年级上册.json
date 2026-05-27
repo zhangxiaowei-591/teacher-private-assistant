@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "schema_version": "0.1.0",
+    "dataset_name": "K12 教材章节目录",
+    "textbook_id": "tb_d876ec1bb888",
+    "stage": "初中",
+    "grade": "7年级",
+    "subject": "生物",
+    "textbook_version": "人教版",
+    "textbook_name": "生物学 七年级上册",
+    "publisher": "人民教育出版社",
+    "chapter_count": 34,
+    "source_textbook_version": "人教版",
+    "source_textbook_name": "义务教育教科书·生物学 七年级上册",
+    "match_status": "exact",
+    "match_confidence": "high",
+    "normalized_source_textbook_name": "生物学 七年级上册",
+    "source_file": "source/K12教材章节明细表_更新版.xlsx"
+  },
+  "chapters": [
+    {
+      "chapter_id": "ch_fd55c31d099d",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 1,
+      "chapter_title": "致同学们",
+      "source_row": 313,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_b5e695598568",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 2,
+      "chapter_title": "第一单元 生物和生物圈",
+      "source_row": 314,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_6e67f79122d6",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 3,
+      "chapter_title": "第一章 认识生物",
+      "source_row": 315,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_95914b13e655",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 4,
+      "chapter_title": "第一节 生物的特征",
+      "source_row": 316,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_a896af013608",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 5,
+      "chapter_title": "第二节 调查周边环境中的生物",
+      "source_row": 317,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_3f6c3afa349b",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 6,
+      "chapter_title": "第二章 了解生物圈",
+      "source_row": 318,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_453b20263b94",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 7,
+      "chapter_title": "第一节 生物与环境的关系",
+      "source_row": 319,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_e93f7a72fde5",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 8,
+      "chapter_title": "第二节 生物与环境组成生态系统",
+      "source_row": 320,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_b2ae4e9fa88e",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 9,
+      "chapter_title": "第三节 生物圈是最大的生态系统",
+      "source_row": 321,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_8c98e0a33def",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 10,
+      "chapter_title": "第二单元 生物体的结构层次",
+      "source_row": 322,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_75c995af7cd5",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 11,
+      "chapter_title": "第一章 细胞是生命活动的基本单位",
+      "source_row": 323,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_30084058d778",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 12,
+      "chapter_title": "第一节 练习使用显微镜",
+      "source_row": 324,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_921088a85e67",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 13,
+      "chapter_title": "第二节 植物细胞",
+      "source_row": 325,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_016b67b2cdb6",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 14,
+      "chapter_title": "第三节 动物细胞",
+      "source_row": 326,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_73ec125c7ef4",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 15,
+      "chapter_title": "第四节 细胞的生活",
+      "source_row": 327,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_9a82a10e3b18",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 16,
+      "chapter_title": "第二章 细胞怎样构成生物体",
+      "source_row": 328,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_39a234a4e5a7",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 17,
+      "chapter_title": "第一节 细胞通过分裂产生新细胞",
+      "source_row": 329,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_1bd5ddcbc37b",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 18,
+      "chapter_title": "第二节 动物体的结构层次",
+      "source_row": 330,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_c14a158f6825",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 19,
+      "chapter_title": "第三节 植物体的结构层次",
+      "source_row": 331,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_0833556dfbd2",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 20,
+      "chapter_title": "第四节 单细胞生物",
+      "source_row": 332,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_d8b4b3bcb213",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 21,
+      "chapter_title": "第三单元 生物圈中的绿色植物",
+      "source_row": 333,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_cb99ddcc92ea",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 22,
+      "chapter_title": "第一章 生物圈中有哪些绿色植物",
+      "source_row": 334,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_6d3aec3ad10d",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 23,
+      "chapter_title": "第一节 藻类、苔藓和蕨类植物",
+      "source_row": 335,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_c56a34d310f2",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 24,
+      "chapter_title": "第二节 种子植物",
+      "source_row": 336,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_bcd56b56982b",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 25,
+      "chapter_title": "第二章 被子植物的一生",
+      "source_row": 337,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_2a79f326f954",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 26,
+      "chapter_title": "第一节 种子的萌发",
+      "source_row": 338,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_b4468f29eb54",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 27,
+      "chapter_title": "第二节 植株的生长",
+      "source_row": 339,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_e369c85459e7",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 28,
+      "chapter_title": "第三节 开花和结果",
+      "source_row": 340,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_da64cfb68c32",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 29,
+      "chapter_title": "第三章 绿色植物与生物圈的水循环",
+      "source_row": 341,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_aa443245c383",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 30,
+      "chapter_title": "第四章 绿色植物是生物圈中有机物的制造者",
+      "source_row": 342,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_f226f4ea361b",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 31,
+      "chapter_title": "第五章 绿色植物与生物圈中碳－氧平衡",
+      "source_row": 343,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_f382686d90cb",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 32,
+      "chapter_title": "第一节 光合作用吸收二氧化碳释放氧气",
+      "source_row": 344,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_9f592ebaa90f",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 33,
+      "chapter_title": "第二节 绿色植物的呼吸作用",
+      "source_row": 345,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_ced946ec3e3d",
+      "textbook_id": "tb_d876ec1bb888",
+      "chapter_order": 34,
+      "chapter_title": "第六章 爱护植被，绿化祖国",
+      "source_row": 346,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    }
+  ]
+}

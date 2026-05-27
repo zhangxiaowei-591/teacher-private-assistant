@@ -1,0 +1,166 @@
+{
+  "metadata": {
+    "schema_version": "0.1.0",
+    "dataset_name": "K12 教材章节目录",
+    "textbook_id": "tb_47e998db8f11",
+    "stage": "初中",
+    "grade": "8年级",
+    "subject": "数学",
+    "textbook_version": "人教版",
+    "textbook_name": "数学 八年级下册",
+    "publisher": "人民教育出版社",
+    "chapter_count": 18,
+    "source_textbook_version": "人教版",
+    "source_textbook_name": "义务教育教科书·数学 八年级下册",
+    "match_status": "exact",
+    "match_confidence": "high",
+    "normalized_source_textbook_name": "数学 八年级下册",
+    "source_file": "source/K12教材章节明细表_更新版.xlsx"
+  },
+  "chapters": [
+    {
+      "chapter_id": "ch_b87d16306fe5",
+      "textbook_id": "tb_47e998db8f11",
+      "chapter_order": 1,
+      "chapter_title": "第十六章 二次根式",
+      "source_row": 204,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_15647c9976ae",
+      "textbook_id": "tb_47e998db8f11",
+      "chapter_order": 2,
+      "chapter_title": "16.1 二次根式",
+      "source_row": 205,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_08b2a92249ec",
+      "textbook_id": "tb_47e998db8f11",
+      "chapter_order": 3,
+      "chapter_title": "16.2 二次根式的乘除",
+      "source_row": 206,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_7f89264db0e9",
+      "textbook_id": "tb_47e998db8f11",
+      "chapter_order": 4,
+      "chapter_title": "16.3 二次根式的加减",
+      "source_row": 207,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_9c7e25f86609",
+      "textbook_id": "tb_47e998db8f11",
+      "chapter_order": 5,
+      "chapter_title": "第十七章 勾股定理",
+      "source_row": 208,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_768df980618e",
+      "textbook_id": "tb_47e998db8f11",
+      "chapter_order": 6,
+      "chapter_title": "17.1 勾股定理",
+      "source_row": 209,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_ac20f778a5c9",
+      "textbook_id": "tb_47e998db8f11",
+      "chapter_order": 7,
+      "chapter_title": "17.2 勾股定理的逆定理",
+      "source_row": 210,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_dc5f7f0a867c",
+      "textbook_id": "tb_47e998db8f11",
+      "chapter_order": 8,
+      "chapter_title": "第十八章 平行四边形",
+      "source_row": 211,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_494e0ef9399c",
+      "textbook_id": "tb_47e998db8f11",
+      "chapter_order": 9,
+      "chapter_title": "18.1 平行四边形",
+      "source_row": 212,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_b9b532d13f18",
+      "textbook_id": "tb_47e998db8f11",
+      "chapter_order": 10,
+      "chapter_title": "18.2 特殊的平行四边形",
+      "source_row": 213,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_cec8eb4bf28c",
+      "textbook_id": "tb_47e998db8f11",
+      "chapter_order": 11,
+      "chapter_title": "第十九章 一次函数",
+      "source_row": 214,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_c73a0972e072",
+      "textbook_id": "tb_47e998db8f11",
+      "chapter_order": 12,
+      "chapter_title": "19.1 函数",
+      "source_row": 215,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_02f22742123b",
+      "textbook_id": "tb_47e998db8f11",
+      "chapter_order": 13,
+      "chapter_title": "19.2 一次函数",
+      "source_row": 216,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_deb0d7e41550",
+      "textbook_id": "tb_47e998db8f11",
+      "chapter_order": 14,
+      "chapter_title": "19.3 课题学习 选择方案",
+      "source_row": 217,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_e862f8f8fecf",
+      "textbook_id": "tb_47e998db8f11",
+      "chapter_order": 15,
+      "chapter_title": "第二十章 数据的分析",
+      "source_row": 218,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_6bc46d2c8d7e",
+      "textbook_id": "tb_47e998db8f11",
+      "chapter_order": 16,
+      "chapter_title": "20.1 数据的集中趋势",
+      "source_row": 219,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_7d4dc8719c30",
+      "textbook_id": "tb_47e998db8f11",
+      "chapter_order": 17,
+      "chapter_title": "20.2 数据的波动程度",
+      "source_row": 220,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_1245900b0807",
+      "textbook_id": "tb_47e998db8f11",
+      "chapter_order": 18,
+      "chapter_title": "20.3 课题学习 体质健康测试中的数据",
+      "source_row": 221,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    }
+  ]
+}

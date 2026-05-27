@@ -1,0 +1,2541 @@
+{
+  "metadata": {
+    "schema_version": "0.1.0",
+    "dataset_name": "K12 教材基础目录",
+    "source_file": "source/K12教材基础明细表_最终版.xlsx",
+    "source_sheet": "教材基础明细",
+    "row_count": 236,
+    "fields": [
+      "textbook_id",
+      "stage",
+      "grade",
+      "subject",
+      "textbook_version",
+      "textbook_name",
+      "publisher",
+      "volume_label",
+      "source_row",
+      "source_file"
+    ],
+    "notes": [
+      "本数据集是教材基础目录，不包含章节目录和电子教材正文。",
+      "textbook_id 由学段、年级、学科、教材版本、教材名称、出版社生成，作为后续章节和教材正文的关联键。"
+    ],
+    "counts": {
+      "stage": {
+        "小学": 96,
+        "初中": 80,
+        "高中": 60
+      },
+      "subject": {
+        "道德与法治": 18,
+        "语文": 23,
+        "数学": 82,
+        "英语": 52,
+        "历史": 11,
+        "地理": 18,
+        "生物": 9,
+        "物理": 11,
+        "化学": 7,
+        "思想政治": 5
+      },
+      "textbook_version": {
+        "统编版": 57,
+        "人教版": 67,
+        "北师大版": 23,
+        "苏教版": 18,
+        "青岛版": 12,
+        "人教版(PEP)": 8,
+        "外研版": 19,
+        "译林版": 8,
+        "沪科版": 9,
+        "仁爱版": 6,
+        "湘教版": 9
+      },
+      "publisher": {
+        "人民教育出版社": 132,
+        "北京师范大学出版社": 23,
+        "江苏凤凰科学技术出版社": 18,
+        "青岛出版社": 12,
+        "外语教学与研究出版社": 19,
+        "译林出版社": 8,
+        "上海科学技术出版社": 9,
+        "科学普及出版社": 6,
+        "湖南教育出版社": 9
+      }
+    }
+  },
+  "hierarchy": [
+    {
+      "stage": "小学",
+      "grades": [
+        {
+          "grade": "1年级",
+          "subjects": [
+            {
+              "subject": "道德与法治",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_46d65bd62a67",
+                      "textbook_name": "道德与法治 一年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_02d32603c0a2",
+                      "textbook_name": "道德与法治 一年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "语文",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_ff551c248c6a",
+                      "textbook_name": "语文 一年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_5b4924a20867",
+                      "textbook_name": "语文 一年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "数学",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_65905fb9ae77",
+                      "textbook_name": "数学 一年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_556e320f9e93",
+                      "textbook_name": "数学 一年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "北师大版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_02ea56641670",
+                      "textbook_name": "数学 一年级上册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_91000fdf2f4b",
+                      "textbook_name": "数学 一年级下册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "苏教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_9400bf6039da",
+                      "textbook_name": "数学 一年级上册",
+                      "publisher": "江苏凤凰科学技术出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_b88c1843517f",
+                      "textbook_name": "数学 一年级下册",
+                      "publisher": "江苏凤凰科学技术出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "青岛版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_e4eaa18dc3a8",
+                      "textbook_name": "数学 一年级上册",
+                      "publisher": "青岛出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_dbd2d96e1fd6",
+                      "textbook_name": "数学 一年级下册",
+                      "publisher": "青岛出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "grade": "2年级",
+          "subjects": [
+            {
+              "subject": "道德与法治",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_5a0eb9645b4f",
+                      "textbook_name": "道德与法治 二年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_172cc46d9547",
+                      "textbook_name": "道德与法治 二年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "语文",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_d11c420bdc18",
+                      "textbook_name": "语文 二年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_876574aafedd",
+                      "textbook_name": "语文 二年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "数学",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_bad99bac0a4d",
+                      "textbook_name": "数学 二年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_7b150db036b0",
+                      "textbook_name": "数学 二年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "北师大版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_e1bc215f4557",
+                      "textbook_name": "数学 二年级上册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_d413ea1bc4c5",
+                      "textbook_name": "数学 二年级下册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "苏教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_79d2b60a311f",
+                      "textbook_name": "数学 二年级上册",
+                      "publisher": "江苏凤凰科学技术出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_fdd00cde905b",
+                      "textbook_name": "数学 二年级下册",
+                      "publisher": "江苏凤凰科学技术出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "青岛版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_26a59e234951",
+                      "textbook_name": "数学 二年级上册",
+                      "publisher": "青岛出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_f130552a25e5",
+                      "textbook_name": "数学 二年级下册",
+                      "publisher": "青岛出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "grade": "3年级",
+          "subjects": [
+            {
+              "subject": "道德与法治",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_c82dbc0fae03",
+                      "textbook_name": "道德与法治 三年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_37cabd2fdde4",
+                      "textbook_name": "道德与法治 三年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "语文",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_50f8f1ec4cb6",
+                      "textbook_name": "语文 三年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_3f40c5d5f445",
+                      "textbook_name": "语文 三年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "数学",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_577a6c6e3bb6",
+                      "textbook_name": "数学 三年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_69ca0531c984",
+                      "textbook_name": "数学 三年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "北师大版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_9ca49b43c32c",
+                      "textbook_name": "数学 三年级上册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_978a8c2badcb",
+                      "textbook_name": "数学 三年级下册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "苏教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_597238071ba8",
+                      "textbook_name": "数学 三年级上册",
+                      "publisher": "江苏凤凰科学技术出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_6b9d36ae946b",
+                      "textbook_name": "数学 三年级下册",
+                      "publisher": "江苏凤凰科学技术出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "青岛版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_2632e4a6a14a",
+                      "textbook_name": "数学 三年级上册",
+                      "publisher": "青岛出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_3cc1823f3e5d",
+                      "textbook_name": "数学 三年级下册",
+                      "publisher": "青岛出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "英语",
+              "versions": [
+                {
+                  "textbook_version": "人教版(PEP)",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_fec2841942b8",
+                      "textbook_name": "英语 三年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_859e921edafd",
+                      "textbook_name": "英语 三年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "外研版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_4a259b89a8a1",
+                      "textbook_name": "英语 三年级上册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_45fefa2a4c8b",
+                      "textbook_name": "英语 三年级下册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "译林版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_94ede43a1fd0",
+                      "textbook_name": "英语 三年级上册",
+                      "publisher": "译林出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_7a96e64e11ce",
+                      "textbook_name": "英语 三年级下册",
+                      "publisher": "译林出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "grade": "4年级",
+          "subjects": [
+            {
+              "subject": "道德与法治",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_febe38c8aa1e",
+                      "textbook_name": "道德与法治 四年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_2330c072e6cc",
+                      "textbook_name": "道德与法治 四年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "语文",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_c00d1dd2d9ea",
+                      "textbook_name": "语文 四年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_c0cc396f2d7a",
+                      "textbook_name": "语文 四年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "数学",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_fdbf4fc7daf1",
+                      "textbook_name": "数学 四年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_847eda122ddb",
+                      "textbook_name": "数学 四年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "北师大版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_58f2c53845db",
+                      "textbook_name": "数学 四年级上册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_8382cdc190a9",
+                      "textbook_name": "数学 四年级下册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "苏教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_23d326c40fcb",
+                      "textbook_name": "数学 四年级上册",
+                      "publisher": "江苏凤凰科学技术出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_e524b98250a1",
+                      "textbook_name": "数学 四年级下册",
+                      "publisher": "江苏凤凰科学技术出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "青岛版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_2e40ae568aab",
+                      "textbook_name": "数学 四年级上册",
+                      "publisher": "青岛出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_44b3b1605fdf",
+                      "textbook_name": "数学 四年级下册",
+                      "publisher": "青岛出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "英语",
+              "versions": [
+                {
+                  "textbook_version": "人教版(PEP)",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_9b2185a32218",
+                      "textbook_name": "英语 四年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_c6e74020ea0a",
+                      "textbook_name": "英语 四年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "外研版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_29c0ab84428d",
+                      "textbook_name": "英语 四年级上册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_865508c1349c",
+                      "textbook_name": "英语 四年级下册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "译林版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_40147a133e31",
+                      "textbook_name": "英语 四年级上册",
+                      "publisher": "译林出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_a6265cce05ea",
+                      "textbook_name": "英语 四年级下册",
+                      "publisher": "译林出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "grade": "5年级",
+          "subjects": [
+            {
+              "subject": "道德与法治",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_29958ef37bab",
+                      "textbook_name": "道德与法治 五年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_29539f61ac19",
+                      "textbook_name": "道德与法治 五年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "语文",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_d1937d89abd4",
+                      "textbook_name": "语文 五年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_fca7a31ee3d8",
+                      "textbook_name": "语文 五年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "数学",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_1280b4ea2e20",
+                      "textbook_name": "数学 五年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_ddfaecc6ead7",
+                      "textbook_name": "数学 五年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "北师大版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_668221f95c11",
+                      "textbook_name": "数学 五年级上册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_581d9414a789",
+                      "textbook_name": "数学 五年级下册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "苏教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_e4370dcf8809",
+                      "textbook_name": "数学 五年级上册",
+                      "publisher": "江苏凤凰科学技术出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_bd0024431bde",
+                      "textbook_name": "数学 五年级下册",
+                      "publisher": "江苏凤凰科学技术出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "青岛版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_f26bc57435e8",
+                      "textbook_name": "数学 五年级上册",
+                      "publisher": "青岛出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_4615d1dd2242",
+                      "textbook_name": "数学 五年级下册",
+                      "publisher": "青岛出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "英语",
+              "versions": [
+                {
+                  "textbook_version": "人教版(PEP)",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_a133498862c5",
+                      "textbook_name": "英语 五年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_31dd8496a8cf",
+                      "textbook_name": "英语 五年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "外研版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_df625e0610fe",
+                      "textbook_name": "英语 五年级上册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_8059af3891b3",
+                      "textbook_name": "英语 五年级下册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "译林版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_c7dda19f9fc6",
+                      "textbook_name": "英语 五年级上册",
+                      "publisher": "译林出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_0ffbeebb62cc",
+                      "textbook_name": "英语 五年级下册",
+                      "publisher": "译林出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "grade": "6年级",
+          "subjects": [
+            {
+              "subject": "道德与法治",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_9bf56a182c89",
+                      "textbook_name": "道德与法治 六年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_c0395fb9d45a",
+                      "textbook_name": "道德与法治 六年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "语文",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_574804ee22c6",
+                      "textbook_name": "语文 六年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_b5dba3095add",
+                      "textbook_name": "语文 六年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "数学",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_6afc5daa819c",
+                      "textbook_name": "数学 六年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_5498811c1868",
+                      "textbook_name": "数学 六年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "北师大版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_0decc9395527",
+                      "textbook_name": "数学 六年级上册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_dc111ed49771",
+                      "textbook_name": "数学 六年级下册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "苏教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_dae71e14eb84",
+                      "textbook_name": "数学 六年级上册",
+                      "publisher": "江苏凤凰科学技术出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_accc4fd659b3",
+                      "textbook_name": "数学 六年级下册",
+                      "publisher": "江苏凤凰科学技术出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "青岛版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_a809d20fb089",
+                      "textbook_name": "数学 六年级上册",
+                      "publisher": "青岛出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_f457c05756b8",
+                      "textbook_name": "数学 六年级下册",
+                      "publisher": "青岛出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "英语",
+              "versions": [
+                {
+                  "textbook_version": "人教版(PEP)",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_88c7896b1316",
+                      "textbook_name": "英语 六年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_92d6fdfc6c2f",
+                      "textbook_name": "英语 六年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "外研版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_d7ff583344d5",
+                      "textbook_name": "英语 六年级上册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_f4a46288ad6d",
+                      "textbook_name": "英语 六年级下册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "译林版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_593f77d53a5b",
+                      "textbook_name": "英语 六年级上册",
+                      "publisher": "译林出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_7af7eda25e9e",
+                      "textbook_name": "英语 六年级下册",
+                      "publisher": "译林出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "初中",
+      "grades": [
+        {
+          "grade": "7年级",
+          "subjects": [
+            {
+              "subject": "道德与法治",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_85569f04ab98",
+                      "textbook_name": "道德与法治 七年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_6cfe0ae0383c",
+                      "textbook_name": "道德与法治 七年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "语文",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_dcc291c2a34b",
+                      "textbook_name": "语文 七年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_046c291693a5",
+                      "textbook_name": "语文 七年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "历史",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_8e3790011390",
+                      "textbook_name": "历史 七年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_504d23731cda",
+                      "textbook_name": "历史 七年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "数学",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_28aeeda6ac13",
+                      "textbook_name": "数学 七年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_4e556d17cd0e",
+                      "textbook_name": "数学 七年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "北师大版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_04faa678ab2d",
+                      "textbook_name": "数学 七年级上册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_d4cf44fe177d",
+                      "textbook_name": "数学 七年级下册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "沪科版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_aa1169c7e2ae",
+                      "textbook_name": "数学 七年级上册",
+                      "publisher": "上海科学技术出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_e8361e2e2175",
+                      "textbook_name": "数学 七年级下册",
+                      "publisher": "上海科学技术出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "苏教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_cef1f63e6da0",
+                      "textbook_name": "数学 七年级上册",
+                      "publisher": "江苏凤凰科学技术出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_86d1e0dea0c5",
+                      "textbook_name": "数学 七年级下册",
+                      "publisher": "江苏凤凰科学技术出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "英语",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_8498ea44e7ac",
+                      "textbook_name": "英语 七年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_a1a4a229bbd6",
+                      "textbook_name": "英语 七年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "外研版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_b63dff921d22",
+                      "textbook_name": "英语 七年级上册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_47df57cdedac",
+                      "textbook_name": "英语 七年级下册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "仁爱版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_6ac101620c55",
+                      "textbook_name": "英语 七年级上册",
+                      "publisher": "科学普及出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_7d4ee22df167",
+                      "textbook_name": "英语 七年级下册",
+                      "publisher": "科学普及出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "地理",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_1b54c00ea696",
+                      "textbook_name": "地理 七年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_b6231f780842",
+                      "textbook_name": "地理 七年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "湘教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_77b8dd1063cb",
+                      "textbook_name": "地理 七年级上册",
+                      "publisher": "湖南教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_f31c279c8aea",
+                      "textbook_name": "地理 七年级下册",
+                      "publisher": "湖南教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "生物",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_d876ec1bb888",
+                      "textbook_name": "生物学 七年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_9aa1196f0f3b",
+                      "textbook_name": "生物学 七年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "grade": "8年级",
+          "subjects": [
+            {
+              "subject": "道德与法治",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_55c6ad4d43e4",
+                      "textbook_name": "道德与法治 八年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_e2617004377f",
+                      "textbook_name": "道德与法治 八年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "语文",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_58dc49b0b804",
+                      "textbook_name": "语文 八年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_1d601688690d",
+                      "textbook_name": "语文 八年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "历史",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_e3852378d1c4",
+                      "textbook_name": "历史 八年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_b0a5d6d4ba67",
+                      "textbook_name": "历史 八年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "数学",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_b0053f2321b3",
+                      "textbook_name": "数学 八年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_47e998db8f11",
+                      "textbook_name": "数学 八年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "北师大版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_46d36a95aad9",
+                      "textbook_name": "数学 八年级上册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_31290a9fe52d",
+                      "textbook_name": "数学 八年级下册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "沪科版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_24d85c16ba1f",
+                      "textbook_name": "数学 八年级上册",
+                      "publisher": "上海科学技术出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_04324eea6dc3",
+                      "textbook_name": "数学 八年级下册",
+                      "publisher": "上海科学技术出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "苏教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_ac43f91b3c0f",
+                      "textbook_name": "数学 八年级上册",
+                      "publisher": "江苏凤凰科学技术出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_36dbb4a8aee5",
+                      "textbook_name": "数学 八年级下册",
+                      "publisher": "江苏凤凰科学技术出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "英语",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_1e22cfe80da1",
+                      "textbook_name": "英语 八年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_b0b3e3b07bb1",
+                      "textbook_name": "英语 八年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "外研版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_17fd7217361c",
+                      "textbook_name": "英语 八年级上册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_dc24c80335aa",
+                      "textbook_name": "英语 八年级下册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "仁爱版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_1e79554fab93",
+                      "textbook_name": "英语 八年级上册",
+                      "publisher": "科学普及出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_07c52f66d716",
+                      "textbook_name": "英语 八年级下册",
+                      "publisher": "科学普及出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "物理",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_5d99cf744e6b",
+                      "textbook_name": "物理 八年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_aea1bc6a1f77",
+                      "textbook_name": "物理 八年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "沪科版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_6303ea518306",
+                      "textbook_name": "物理 八年级上册",
+                      "publisher": "上海科学技术出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_ea0ddb514f75",
+                      "textbook_name": "物理 八年级下册",
+                      "publisher": "上海科学技术出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "地理",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_0937a1aa7567",
+                      "textbook_name": "地理 八年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_f9ad5583139b",
+                      "textbook_name": "地理 八年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "湘教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_c9a210b93215",
+                      "textbook_name": "地理 八年级上册",
+                      "publisher": "湖南教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_3b0a5c1c6937",
+                      "textbook_name": "地理 八年级下册",
+                      "publisher": "湖南教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "生物",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_8a565bee0457",
+                      "textbook_name": "生物学 八年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_1f1d4b4cc7e4",
+                      "textbook_name": "生物学 八年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "grade": "9年级",
+          "subjects": [
+            {
+              "subject": "道德与法治",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_57874d69ba66",
+                      "textbook_name": "道德与法治 九年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_a6297ff0e2b8",
+                      "textbook_name": "道德与法治 九年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "语文",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_93ff225058c1",
+                      "textbook_name": "语文 九年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_7d9adff28880",
+                      "textbook_name": "语文 九年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "历史",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_6ca6f5720055",
+                      "textbook_name": "历史 九年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_78dc0787aa2f",
+                      "textbook_name": "历史 九年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "数学",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_4c9480940893",
+                      "textbook_name": "数学 九年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_30cb39c0088e",
+                      "textbook_name": "数学 九年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "北师大版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_b011ca87ae24",
+                      "textbook_name": "数学 九年级上册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_6a2c95e65c87",
+                      "textbook_name": "数学 九年级下册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "沪科版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_1eb6619bd15a",
+                      "textbook_name": "数学 九年级上册",
+                      "publisher": "上海科学技术出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_37d6ba223793",
+                      "textbook_name": "数学 九年级下册",
+                      "publisher": "上海科学技术出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "苏教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_3c06445aa628",
+                      "textbook_name": "数学 九年级上册",
+                      "publisher": "江苏凤凰科学技术出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_4c1c715de208",
+                      "textbook_name": "数学 九年级下册",
+                      "publisher": "江苏凤凰科学技术出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "英语",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_5b591c11fcef",
+                      "textbook_name": "英语 九年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_7f577708981d",
+                      "textbook_name": "英语 九年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "外研版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_564e29a4443a",
+                      "textbook_name": "英语 九年级上册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_f315d1bb44fe",
+                      "textbook_name": "英语 九年级下册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "仁爱版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_4b138ca8fca8",
+                      "textbook_name": "英语 九年级上册",
+                      "publisher": "科学普及出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_b85f5de040fe",
+                      "textbook_name": "英语 九年级下册",
+                      "publisher": "科学普及出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "物理",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_a5420df83a52",
+                      "textbook_name": "物理 九年级全一册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "全一册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "沪科版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_05ef7295db94",
+                      "textbook_name": "物理 九年级全一册",
+                      "publisher": "上海科学技术出版社",
+                      "volume_label": "全一册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "化学",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_a63cbdfaf6bf",
+                      "textbook_name": "化学 九年级上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "上册"
+                    },
+                    {
+                      "textbook_id": "tb_851d51b00d38",
+                      "textbook_name": "化学 九年级下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "下册"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "高中",
+      "grades": [
+        {
+          "grade": "高一",
+          "subjects": [
+            {
+              "subject": "思想政治",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_c47ee98cdc83",
+                      "textbook_name": "思想政治 必修 第一册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第一册"
+                    },
+                    {
+                      "textbook_id": "tb_029a41562956",
+                      "textbook_name": "思想政治 必修 第二册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第二册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "语文",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_c16855709975",
+                      "textbook_name": "语文 必修 上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修"
+                    },
+                    {
+                      "textbook_id": "tb_4f068ca4a464",
+                      "textbook_name": "语文 必修 下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "历史",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_cb2e4a810511",
+                      "textbook_name": "历史 必修 上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修"
+                    },
+                    {
+                      "textbook_id": "tb_18a40769271c",
+                      "textbook_name": "历史 必修 下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "数学",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_1f12f343d21c",
+                      "textbook_name": "数学 必修 第一册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第一册"
+                    },
+                    {
+                      "textbook_id": "tb_3ddb71ec6a97",
+                      "textbook_name": "数学 必修 第二册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第二册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "北师大版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_0c57a67c476d",
+                      "textbook_name": "数学 必修 第一册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "必修 第一册"
+                    },
+                    {
+                      "textbook_id": "tb_1a952512e2c7",
+                      "textbook_name": "数学 必修 第二册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "必修 第二册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "英语",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_d061b3a25c32",
+                      "textbook_name": "英语 必修 第一册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第一册"
+                    },
+                    {
+                      "textbook_id": "tb_01980fdb8e10",
+                      "textbook_name": "英语 必修 第二册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第二册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "外研版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_767d70781440",
+                      "textbook_name": "英语 必修 第一册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "必修 第一册"
+                    },
+                    {
+                      "textbook_id": "tb_4cdd103d9e73",
+                      "textbook_name": "英语 必修 第二册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "必修 第二册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "物理",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_47d64bba5bb4",
+                      "textbook_name": "物理 必修 第一册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第一册"
+                    },
+                    {
+                      "textbook_id": "tb_47ad205a3547",
+                      "textbook_name": "物理 必修 第二册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第二册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "化学",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_31a7429761dc",
+                      "textbook_name": "化学 必修 第一册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第一册"
+                    },
+                    {
+                      "textbook_id": "tb_ffc85bf66bdd",
+                      "textbook_name": "化学 必修 第二册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第二册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "生物",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_c58cb0e11683",
+                      "textbook_name": "生物学 必修1 分子与细胞",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修1"
+                    },
+                    {
+                      "textbook_id": "tb_55a0b53fc2f8",
+                      "textbook_name": "生物学 必修2 遗传与进化",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "地理",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_34c1b6b748dc",
+                      "textbook_name": "地理 必修 第一册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第一册"
+                    },
+                    {
+                      "textbook_id": "tb_1c632d206f4f",
+                      "textbook_name": "地理 必修 第二册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第二册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "湘教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_0755bdb1763a",
+                      "textbook_name": "地理 必修 第一册",
+                      "publisher": "湖南教育出版社",
+                      "volume_label": "必修 第一册"
+                    },
+                    {
+                      "textbook_id": "tb_c1c8988a0fcf",
+                      "textbook_name": "地理 必修 第二册",
+                      "publisher": "湖南教育出版社",
+                      "volume_label": "必修 第二册"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "grade": "高二",
+          "subjects": [
+            {
+              "subject": "思想政治",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_e446afdedbff",
+                      "textbook_name": "思想政治 选择性必修 第一册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第一册"
+                    },
+                    {
+                      "textbook_id": "tb_f71a50580597",
+                      "textbook_name": "思想政治 选择性必修 第二册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第二册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "语文",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_d09a7a3c3b65",
+                      "textbook_name": "语文 选择性必修 上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修"
+                    },
+                    {
+                      "textbook_id": "tb_f681ab051adb",
+                      "textbook_name": "语文 选择性必修 下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "历史",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_5b2e6a94820a",
+                      "textbook_name": "历史 选择性必修 上册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修"
+                    },
+                    {
+                      "textbook_id": "tb_802427e026e4",
+                      "textbook_name": "历史 选择性必修 下册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "数学",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_6cf6d3b05be9",
+                      "textbook_name": "数学 选择性必修 第一册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第一册"
+                    },
+                    {
+                      "textbook_id": "tb_1d7e0a804493",
+                      "textbook_name": "数学 选择性必修 第二册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第二册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "北师大版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_66745c0e9542",
+                      "textbook_name": "数学 选择性必修 第一册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "必修 第一册"
+                    },
+                    {
+                      "textbook_id": "tb_6a2bfcb0b3b2",
+                      "textbook_name": "数学 选择性必修 第二册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "必修 第二册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "英语",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_d6a176cd8fde",
+                      "textbook_name": "英语 选择性必修 第一册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第一册"
+                    },
+                    {
+                      "textbook_id": "tb_209944400097",
+                      "textbook_name": "英语 选择性必修 第二册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第二册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "外研版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_3cb1c50465a7",
+                      "textbook_name": "英语 选择性必修 第一册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "必修 第一册"
+                    },
+                    {
+                      "textbook_id": "tb_0afa27c9dcbe",
+                      "textbook_name": "英语 选择性必修 第二册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "必修 第二册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "物理",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_9c3424886827",
+                      "textbook_name": "物理 选择性必修 第一册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第一册"
+                    },
+                    {
+                      "textbook_id": "tb_4bab3980f330",
+                      "textbook_name": "物理 选择性必修 第二册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第二册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "化学",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_340ea88ff34b",
+                      "textbook_name": "化学 选择性必修 第一册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第一册"
+                    },
+                    {
+                      "textbook_id": "tb_f8512be36713",
+                      "textbook_name": "化学 选择性必修 第二册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第二册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "生物",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_ea830ad23841",
+                      "textbook_name": "生物学 选择性必修1 稳态与调节",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修1"
+                    },
+                    {
+                      "textbook_id": "tb_bacc72e028ca",
+                      "textbook_name": "生物学 选择性必修2 生物与环境",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "地理",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_b32fdb26b0bd",
+                      "textbook_name": "地理 选择性必修 自然地理基础",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修"
+                    },
+                    {
+                      "textbook_id": "tb_b0c21c5110ac",
+                      "textbook_name": "地理 选择性必修 区域发展",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "湘教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_f12d4489e6ba",
+                      "textbook_name": "地理 选择性必修 自然地理基础",
+                      "publisher": "湖南教育出版社",
+                      "volume_label": "必修"
+                    },
+                    {
+                      "textbook_id": "tb_a45bae7f69e3",
+                      "textbook_name": "地理 选择性必修 区域发展",
+                      "publisher": "湖南教育出版社",
+                      "volume_label": "必修"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "grade": "高三",
+          "subjects": [
+            {
+              "subject": "思想政治",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_910313d17cef",
+                      "textbook_name": "思想政治 选择性必修 第三册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第三册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "语文",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_f13e55437a8c",
+                      "textbook_name": "语文 选择性必修 中册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "历史",
+              "versions": [
+                {
+                  "textbook_version": "统编版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_3ff2afd911c2",
+                      "textbook_name": "历史 选择性必修 第三册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第三册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "数学",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_44fc77e07b44",
+                      "textbook_name": "数学 选择性必修 第三册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第三册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "北师大版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_7ac8bc34685f",
+                      "textbook_name": "数学 选择性必修 第三册",
+                      "publisher": "北京师范大学出版社",
+                      "volume_label": "必修 第三册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "英语",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_b596550953f1",
+                      "textbook_name": "英语 选择性必修 第三册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第三册"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "外研版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_e15be9eaeee7",
+                      "textbook_name": "英语 选择性必修 第三册",
+                      "publisher": "外语教学与研究出版社",
+                      "volume_label": "必修 第三册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "物理",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_2986c3ad65bf",
+                      "textbook_name": "物理 选择性必修 第三册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第三册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "化学",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_f05833ab3e67",
+                      "textbook_name": "化学 选择性必修 第三册",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修 第三册"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "生物",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_d785967238fd",
+                      "textbook_name": "生物学 选择性必修3 生物技术与工程",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "subject": "地理",
+              "versions": [
+                {
+                  "textbook_version": "人教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_47a4e64e39c0",
+                      "textbook_name": "地理 选择性必修 资源、环境与国家安全",
+                      "publisher": "人民教育出版社",
+                      "volume_label": "必修"
+                    }
+                  ]
+                },
+                {
+                  "textbook_version": "湘教版",
+                  "textbooks": [
+                    {
+                      "textbook_id": "tb_eefe7f212a3a",
+                      "textbook_name": "地理 选择性必修 资源、环境与国家安全",
+                      "publisher": "湖南教育出版社",
+                      "volume_label": "必修"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

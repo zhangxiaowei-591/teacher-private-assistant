@@ -3,6 +3,7 @@
 import {
   BugIcon,
   ChevronsUpDown,
+  ContactIcon,
   GlobeIcon,
   InfoIcon,
   MailIcon,
@@ -53,7 +54,13 @@ function NavMenuButtonContent({
 export function WorkspaceNavMenu() {
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [settingsDefaultSection, setSettingsDefaultSection] = useState<
-    "appearance" | "memory" | "tools" | "skills" | "notification" | "about"
+    | "appearance"
+    | "personalInfo"
+    | "memory"
+    | "tools"
+    | "skills"
+    | "notification"
+    | "about"
   >("appearance");
   const [mounted, setMounted] = useState(false);
   const { open: isSidebarOpen } = useSidebar();
@@ -88,6 +95,15 @@ export function WorkspaceNavMenu() {
                 sideOffset={4}
               >
                 <DropdownMenuGroup>
+                  <DropdownMenuItem
+                    onClick={() => {
+                      setSettingsDefaultSection("personalInfo");
+                      setSettingsOpen(true);
+                    }}
+                  >
+                    <ContactIcon />
+                    {t.settings.sections.personalInfo}
+                  </DropdownMenuItem>
                   <DropdownMenuItem
                     onClick={() => {
                       setSettingsDefaultSection("appearance");

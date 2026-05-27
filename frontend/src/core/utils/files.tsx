@@ -170,6 +170,24 @@ export function checkCodeFile(
   };
 }
 
+export function isImageFile(filepath: string) {
+  switch (getFileExtension(filepath)) {
+    case "jpg":
+    case "jpeg":
+    case "png":
+    case "gif":
+    case "bmp":
+    case "tiff":
+    case "ico":
+    case "webp":
+    case "svg":
+    case "heic":
+      return true;
+    default:
+      return false;
+  }
+}
+
 export function getFileExtensionDisplayName(filepath: string) {
   const fileName = getFileName(filepath);
   const extension = fileName.split(".").pop()!.toLocaleLowerCase();

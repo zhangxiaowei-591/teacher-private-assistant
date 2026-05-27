@@ -11,6 +11,22 @@ English | [中文](./README_zh.md) | [日本語](./README_ja.md) | [Français](.
 
 DeerFlow (**D**eep **E**xploration and **E**fficient **R**esearch **Flow**) is an open-source **super agent harness** that orchestrates **sub-agents**, **memory**, and **sandboxes** to do almost anything — powered by **extensible skills**.
 
+## Teacher Assistant Customization
+
+This local project is being adapted into a Chinese teacher private assistant. The workspace quick action now exposes **教学设计** as the first teaching workflow. Selecting it opens a structured confirmation dialog for the teacher to confirm subject, textbook version, chapter/topic, optional teaching context, and output scope.
+
+The frontend now uses two interaction paths instead of dropping a long text prompt into the composer. Clicking the `教学设计` quick action opens a focused confirmation dialog. When a teacher directly types an underspecified request such as “我要做教学设计”, the request is shown as a normal chat turn first, then the conversation renders the same interactive form before any model draft is requested. Confirming the form keeps the original request and confirmed summary visible in the chat, while the hidden model prompt contains only the selected and filled values.
+
+The bundled `teaching-design` skill backs the same workflow for agent-side behavior. Its required fields are `学段学科`, `教材版本`, `教材`, `章节`, `课时`, and `输出范围`. The output scope supports any combination of `教案`, `学案`, and `作业设计`, and `教学目标侧重` supports multiple selections.
+
+The bundled `teaching-design-optimization` skill handles follow-up requests such as “继续优化这个教案”. These requests reuse the current draft and conversation context instead of reopening the new-design confirmation form.
+
+Teacher high-frequency task entries are now routed through the frontend scenario layer under `frontend/src/core/scenarios/`. The first implemented scenario is `teaching-design`, which owns intent detection, field inference, prompt construction, and control-marker cleanup outside the UI components.
+
+Provider-side content inspection failures are converted into a localized recovery message instead of exposing raw LLM payloads in the conversation. The frontend stream error formatter applies the same recovery copy when provider errors arrive through the stream error path.
+
+Task/tool progress steps are expanded by default during generation so teachers can see what the assistant is doing while waiting. Teaching-design confirmation also shows a short local progress list immediately; backend `write_todos` steps take over when available.
+
 https://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18
 
 > [!NOTE]

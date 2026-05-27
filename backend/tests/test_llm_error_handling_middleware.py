@@ -96,6 +96,23 @@ def test_async_model_call_returns_user_message_for_quota_errors() -> None:
     assert "out of quota" in str(result.content)
 
 
+def test_data_inspection_error_returns_localized_user_message() -> None:
+    middleware = _build_middleware(retry_max_attempts=3)
+    exc = FakeError(
+        "<400> InternalError.Algo.DataInspectionFailed: Input text data may contain inappropriate content",
+        status_code=400,
+        code="data_inspection_failed",
+    )
+
+    retriable, reason = middleware._classify_error(exc)
+    message = middleware._build_user_message(exc, reason)
+
+    assert retriable is False
+    assert reason == "data_inspection"
+    assert "内容安全检查" in message
+    assert "LLM request failed" not in message
+
+
 def test_sync_model_call_uses_retry_after_header(monkeypatch: pytest.MonkeyPatch) -> None:
     middleware = _build_middleware(retry_max_attempts=2, retry_base_delay_ms=10, retry_cap_delay_ms=10)
     waits: list[float] = []

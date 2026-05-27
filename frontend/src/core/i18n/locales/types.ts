@@ -37,6 +37,7 @@ export interface Translations {
     import: string;
     export: string;
     exportAsMarkdown: string;
+    exportAsWord: string;
     exportAsJSON: string;
     exportSuccess: string;
   };
@@ -50,6 +51,7 @@ export interface Translations {
   welcome: {
     greeting: string;
     description: string;
+    digitalHumanHint: string;
     createYourOwnSkill: string;
     createYourOwnSkillDescription: string;
   };
@@ -95,6 +97,8 @@ export interface Translations {
     followupConfirmReplace: string;
     suggestions: {
       suggestion: string;
+      description?: string;
+      meta?: string;
       prompt: string;
       icon: LucideIcon;
     }[];
@@ -279,6 +283,7 @@ export interface Translations {
     description: string;
     sections: {
       account: string;
+      personalInfo: string;
       appearance: string;
       memory: string;
       tools: string;

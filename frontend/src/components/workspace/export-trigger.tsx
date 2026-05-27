@@ -1,6 +1,6 @@
 "use client";
 
-import { Download, FileJson, FileText } from "lucide-react";
+import { Download, FileJson, FileText, FileType } from "lucide-react";
 import { useCallback } from "react";
 import { toast } from "sonner";
 
@@ -15,6 +15,7 @@ import { useI18n } from "@/core/i18n/hooks";
 import {
   exportThreadAsJSON,
   exportThreadAsMarkdown,
+  exportThreadAsWordDocument,
 } from "@/core/threads/export";
 import type { AgentThread } from "@/core/threads/types";
 
@@ -28,7 +29,7 @@ export function ExportTrigger({ threadId }: { threadId: string }) {
   const messages = thread.messages;
 
   const handleExport = useCallback(
-    (format: "markdown" | "json") => {
+    (format: "markdown" | "json" | "word") => {
       if (messages.length === 0) {
         toast.error(t.conversation.noMessages);
         return;
@@ -41,6 +42,8 @@ export function ExportTrigger({ threadId }: { threadId: string }) {
 
       if (format === "markdown") {
         exportThreadAsMarkdown(agentThread, messages);
+      } else if (format === "word") {
+        exportThreadAsWordDocument(agentThread, messages);
       } else {
         exportThreadAsJSON(agentThread, messages);
       }
@@ -70,6 +73,10 @@ export function ExportTrigger({ threadId }: { threadId: string }) {
         <DropdownMenuItem onSelect={() => handleExport("markdown")}>
           <FileText className="text-muted-foreground" />
           <span>{t.common.exportAsMarkdown}</span>
+        </DropdownMenuItem>
+        <DropdownMenuItem onSelect={() => handleExport("word")}>
+          <FileType className="text-muted-foreground" />
+          <span>{t.common.exportAsWord}</span>
         </DropdownMenuItem>
         <DropdownMenuItem onSelect={() => handleExport("json")}>
           <FileJson className="text-muted-foreground" />

@@ -34,7 +34,7 @@ import { urlOfArtifact } from "@/core/artifacts/utils";
 import { useI18n } from "@/core/i18n/hooks";
 import { installSkill } from "@/core/skills/api";
 import { streamdownPlugins } from "@/core/streamdown";
-import { checkCodeFile, getFileName } from "@/core/utils/files";
+import { checkCodeFile, getFileName, isImageFile } from "@/core/utils/files";
 import { env } from "@/env";
 import { cn } from "@/lib/utils";
 
@@ -68,6 +68,9 @@ export function ArtifactFileDetail({
   const isSkillFile = useMemo(() => {
     return filepath.endsWith(".skill");
   }, [filepath]);
+  const isImageArtifact = useMemo(() => {
+    return !isWriteFile && isImageFile(filepath);
+  }, [filepath, isWriteFile]);
   const { isCodeFile, language } = useMemo(() => {
     if (isWriteFile) {
       let language = checkCodeFile(filepath).language;
@@ -264,7 +267,16 @@ export function ArtifactFileDetail({
             readonly
           />
         )}
-        {!isCodeFile && (
+        {isImageArtifact && (
+          <div className="flex size-full items-center justify-center overflow-auto bg-muted/20 p-4">
+            <img
+              className="max-h-full max-w-full object-contain"
+              src={urlOfArtifact({ filepath, threadId, isMock })}
+              alt={getFileName(filepath)}
+            />
+          </div>
+        )}
+        {!isCodeFile && !isImageArtifact && (
           <iframe
             className="size-full"
             src={urlOfArtifact({ filepath, threadId, isMock })}

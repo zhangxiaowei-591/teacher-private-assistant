@@ -1,0 +1,190 @@
+{
+  "metadata": {
+    "schema_version": "0.1.0",
+    "dataset_name": "K12 教材章节目录",
+    "textbook_id": "tb_4c9480940893",
+    "stage": "初中",
+    "grade": "9年级",
+    "subject": "数学",
+    "textbook_version": "人教版",
+    "textbook_name": "数学 九年级上册",
+    "publisher": "人民教育出版社",
+    "chapter_count": 21,
+    "source_textbook_version": "人教版",
+    "source_textbook_name": "义务教育教科书·数学 九年级上册",
+    "match_status": "exact",
+    "match_confidence": "high",
+    "normalized_source_textbook_name": "数学 九年级上册",
+    "source_file": "source/K12教材章节明细表_更新版.xlsx"
+  },
+  "chapters": [
+    {
+      "chapter_id": "ch_441d7f923d44",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 1,
+      "chapter_title": "第二十一章 一元二次方程",
+      "source_row": 222,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_6861bf8fa0d7",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 2,
+      "chapter_title": "21.1 一元二次方程",
+      "source_row": 223,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_4559920d1015",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 3,
+      "chapter_title": "21.2 解一元二次方程",
+      "source_row": 224,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_1611452a35fd",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 4,
+      "chapter_title": "21.3 实际问题与一元二次方程",
+      "source_row": 225,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_fe12ceb9e279",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 5,
+      "chapter_title": "第二十二章 二次函数",
+      "source_row": 226,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_6334860ba875",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 6,
+      "chapter_title": "22.1 二次函数的图象和性质",
+      "source_row": 227,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_8dc51ccc1128",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 7,
+      "chapter_title": "22.2 二次函数与一元二次方程",
+      "source_row": 228,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_5b4b6119c59a",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 8,
+      "chapter_title": "22.3 实际问题与二次函数",
+      "source_row": 229,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_952b48d9ea59",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 9,
+      "chapter_title": "第二十三章 旋转",
+      "source_row": 230,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_ff5ae5219dfd",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 10,
+      "chapter_title": "23.1 图形的旋转",
+      "source_row": 231,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_5a8e8ebb398e",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 11,
+      "chapter_title": "23.2 中心对称",
+      "source_row": 232,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_3ff03c9eab37",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 12,
+      "chapter_title": "23.3 课题学习 图案设计",
+      "source_row": 233,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_7bbaa12203f4",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 13,
+      "chapter_title": "第二十四章 圆",
+      "source_row": 234,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_53d5982b9d56",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 14,
+      "chapter_title": "24.1 圆的有关性质",
+      "source_row": 235,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_e118f7f98f89",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 15,
+      "chapter_title": "24.2 点和圆、直线和圆的位置关系",
+      "source_row": 236,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_d9511f022655",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 16,
+      "chapter_title": "24.3 正多边形和圆",
+      "source_row": 237,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_d1e101f47d4d",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 17,
+      "chapter_title": "24.4 弧长和扇形面积",
+      "source_row": 238,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_3541f630d6d3",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 18,
+      "chapter_title": "第二十五章 概率初步",
+      "source_row": 239,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_0473cf17b543",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 19,
+      "chapter_title": "25.1 随机事件与概率",
+      "source_row": 240,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_109c1b639821",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 20,
+      "chapter_title": "25.2 用列举法求概率",
+      "source_row": 241,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_932149a03019",
+      "textbook_id": "tb_4c9480940893",
+      "chapter_order": 21,
+      "chapter_title": "25.3 用频率估计概率",
+      "source_row": 242,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    }
+  ]
+}

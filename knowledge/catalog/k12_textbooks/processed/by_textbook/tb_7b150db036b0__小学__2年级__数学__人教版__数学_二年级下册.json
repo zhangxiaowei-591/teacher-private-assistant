@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "schema_version": "0.1.0",
+    "dataset_name": "K12 教材章节目录",
+    "textbook_id": "tb_7b150db036b0",
+    "stage": "小学",
+    "grade": "2年级",
+    "subject": "数学",
+    "textbook_version": "人教版",
+    "textbook_name": "数学 二年级下册",
+    "publisher": "人民教育出版社",
+    "chapter_count": 10,
+    "source_textbook_version": "人教版",
+    "source_textbook_name": "义务教育教科书·数学 二年级下册",
+    "match_status": "exact",
+    "match_confidence": "high",
+    "normalized_source_textbook_name": "数学 二年级下册",
+    "source_file": "source/K12教材章节明细表_更新版.xlsx"
+  },
+  "chapters": [
+    {
+      "chapter_id": "ch_50c827f8c6e2",
+      "textbook_id": "tb_7b150db036b0",
+      "chapter_order": 1,
+      "chapter_title": "数据收集整理",
+      "source_row": 56,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_cd3fdad80d50",
+      "textbook_id": "tb_7b150db036b0",
+      "chapter_order": 2,
+      "chapter_title": "表内除法(一)",
+      "source_row": 57,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_7b016b3680ab",
+      "textbook_id": "tb_7b150db036b0",
+      "chapter_order": 3,
+      "chapter_title": "图形的运动(一)",
+      "source_row": 58,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_65948d94b434",
+      "textbook_id": "tb_7b150db036b0",
+      "chapter_order": 4,
+      "chapter_title": "表内除法(二)",
+      "source_row": 59,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_17c7a9cc4ef8",
+      "textbook_id": "tb_7b150db036b0",
+      "chapter_order": 5,
+      "chapter_title": "混合运算",
+      "source_row": 60,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_4969565b7a12",
+      "textbook_id": "tb_7b150db036b0",
+      "chapter_order": 6,
+      "chapter_title": "有余数的除法",
+      "source_row": 61,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_a12cca754d46",
+      "textbook_id": "tb_7b150db036b0",
+      "chapter_order": 7,
+      "chapter_title": "万以内数的认识",
+      "source_row": 62,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_4958ab8d4373",
+      "textbook_id": "tb_7b150db036b0",
+      "chapter_order": 8,
+      "chapter_title": "克和千克",
+      "source_row": 63,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_d3e75fca3c60",
+      "textbook_id": "tb_7b150db036b0",
+      "chapter_order": 9,
+      "chapter_title": "数学广角─推理",
+      "source_row": 64,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_95aff35ce369",
+      "textbook_id": "tb_7b150db036b0",
+      "chapter_order": 10,
+      "chapter_title": "总复习",
+      "source_row": 65,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "schema_version": "0.1.0",
+    "dataset_name": "K12 教材章节目录",
+    "textbook_id": "tb_851d51b00d38",
+    "stage": "初中",
+    "grade": "9年级",
+    "subject": "化学",
+    "textbook_version": "人教版",
+    "textbook_name": "化学 九年级下册",
+    "publisher": "人民教育出版社",
+    "chapter_count": 23,
+    "source_textbook_version": "人教版",
+    "source_textbook_name": "义务教育教科书·化学 九年级下册",
+    "match_status": "exact",
+    "match_confidence": "high",
+    "normalized_source_textbook_name": "化学 九年级下册",
+    "source_file": "source/K12教材章节明细表_更新版.xlsx"
+  },
+  "chapters": [
+    {
+      "chapter_id": "ch_3945cefe19cd",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 1,
+      "chapter_title": "第八单元 金属和金属材料",
+      "source_row": 290,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_dfbdd0239937",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 2,
+      "chapter_title": "课题1 金属材料",
+      "source_row": 291,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_0773f9a17c0b",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 3,
+      "chapter_title": "课题2 金属的化学性质",
+      "source_row": 292,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_99dd6177c847",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 4,
+      "chapter_title": "课题3 金属资源的利用和保护",
+      "source_row": 293,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_048007b8f7b2",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 5,
+      "chapter_title": "实验活动4 金属的物理性质和某些化学性质",
+      "source_row": 294,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_bc667c945655",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 6,
+      "chapter_title": "第九单元 溶液",
+      "source_row": 295,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_369be4e9f20b",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 7,
+      "chapter_title": "课题1 溶液的形成",
+      "source_row": 296,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_952abd796cbf",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 8,
+      "chapter_title": "课题2 溶解度",
+      "source_row": 297,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_acd05a332308",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 9,
+      "chapter_title": "课题3 溶液的浓度",
+      "source_row": 298,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_a739368a8653",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 10,
+      "chapter_title": "实验活动5 一定溶质质量分数的氯化钠溶液的配制",
+      "source_row": 299,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_77fbbbe3686a",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 11,
+      "chapter_title": "第十单元 酸和碱",
+      "source_row": 300,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_c69958ff0998",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 12,
+      "chapter_title": "课题1 常见的酸和碱",
+      "source_row": 301,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_5144ed89a6be",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 13,
+      "chapter_title": "课题2 酸和碱的中和反应",
+      "source_row": 302,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_3768d39330a7",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 14,
+      "chapter_title": "实验活动6 酸、碱的化学性质",
+      "source_row": 303,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_49b73a1a974a",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 15,
+      "chapter_title": "实验活动7 溶液酸碱性的检验",
+      "source_row": 304,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_445d74872075",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 16,
+      "chapter_title": "第十一单元 盐 化肥",
+      "source_row": 305,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_4c69d2f9db3a",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 17,
+      "chapter_title": "课题1 生活中常见的盐",
+      "source_row": 306,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_791a85b02aa6",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 18,
+      "chapter_title": "课题2 化学肥料",
+      "source_row": 307,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_cbd1230386d1",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 19,
+      "chapter_title": "实验活动8 粗盐中难溶性杂质的去除",
+      "source_row": 308,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_62fcd9a43da1",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 20,
+      "chapter_title": "第十二单元 化学与生活",
+      "source_row": 309,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_4160bcdffad5",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 21,
+      "chapter_title": "课题1 人类重要的营养物质",
+      "source_row": 310,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_8ed12ba9d6a0",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 22,
+      "chapter_title": "课题2 化学元素与人体健康",
+      "source_row": 311,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_e3b0ac27bf86",
+      "textbook_id": "tb_851d51b00d38",
+      "chapter_order": 23,
+      "chapter_title": "课题3 有机合成材料",
+      "source_row": 312,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    }
+  ]
+}

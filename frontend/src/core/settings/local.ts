@@ -2,6 +2,11 @@ import type { TokenUsageInlineMode } from "../messages/usage-model";
 import type { AgentThreadContext } from "../threads";
 
 export const DEFAULT_LOCAL_SETTINGS: LocalSettings = {
+  personalInfo: {
+    username: "",
+    school: "",
+    teachingAssignments: [],
+  },
   notification: {
     enabled: true,
   },
@@ -24,6 +29,19 @@ function isBrowser(): boolean {
 }
 
 export interface LocalSettings {
+  personalInfo: {
+    username: string;
+    school: string;
+    teachingAssignments: {
+      id: string;
+      stage: string;
+      grade: string;
+      subject: string;
+      textbookVersion: string;
+      textbookId: string;
+      textbookName: string;
+    }[];
+  };
   notification: {
     enabled: boolean;
   };
@@ -60,6 +78,13 @@ function mergeLocalSettings(settings?: Partial<LocalSettings>): LocalSettings {
     notification: {
       ...DEFAULT_LOCAL_SETTINGS.notification,
       ...settings?.notification,
+    },
+    personalInfo: {
+      ...DEFAULT_LOCAL_SETTINGS.personalInfo,
+      ...settings?.personalInfo,
+      teachingAssignments:
+        settings?.personalInfo?.teachingAssignments ??
+        DEFAULT_LOCAL_SETTINGS.personalInfo.teachingAssignments,
     },
   };
 }

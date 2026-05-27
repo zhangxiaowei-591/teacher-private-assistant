@@ -1,0 +1,214 @@
+{
+  "metadata": {
+    "schema_version": "0.1.0",
+    "dataset_name": "K12 教材章节目录",
+    "textbook_id": "tb_1f1d4b4cc7e4",
+    "stage": "初中",
+    "grade": "8年级",
+    "subject": "生物",
+    "textbook_version": "人教版",
+    "textbook_name": "生物学 八年级下册",
+    "publisher": "人民教育出版社",
+    "chapter_count": 24,
+    "source_textbook_version": "人教版",
+    "source_textbook_name": "义务教育教科书·生物学 八年级下册",
+    "match_status": "exact",
+    "match_confidence": "high",
+    "normalized_source_textbook_name": "生物学 八年级下册",
+    "source_file": "source/K12教材章节明细表_更新版.xlsx"
+  },
+  "chapters": [
+    {
+      "chapter_id": "ch_5cc79dd74ccd",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 1,
+      "chapter_title": "第七单元 生物圈中生命的延续和发展",
+      "source_row": 401,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_bef0a1fe4dbb",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 2,
+      "chapter_title": "第一章 生物的生殖和发育",
+      "source_row": 402,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_f8da706ec45e",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 3,
+      "chapter_title": "第一节 植物的生殖",
+      "source_row": 403,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_1473c153c28b",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 4,
+      "chapter_title": "第二节 昆虫的生殖和发育",
+      "source_row": 404,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_d0ef2cde76d5",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 5,
+      "chapter_title": "第三节 两栖动物的生殖和发育",
+      "source_row": 405,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_cc4e38eafa18",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 6,
+      "chapter_title": "第四节 鸟的生殖和发育",
+      "source_row": 406,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_dcf5102d5cb1",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 7,
+      "chapter_title": "第二章 生物的遗传和变异",
+      "source_row": 407,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_9560bfe76c3d",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 8,
+      "chapter_title": "第一节 基因控制生物的性状",
+      "source_row": 408,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_23dbd30fb98e",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 9,
+      "chapter_title": "第二节 基因在亲子代间的传递",
+      "source_row": 409,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_a32582ecbb0a",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 10,
+      "chapter_title": "第三节 基因的显性和隐性",
+      "source_row": 410,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_7f2edcb02687",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 11,
+      "chapter_title": "第四节 人的性别遗传",
+      "source_row": 411,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_f0d5d1458f84",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 12,
+      "chapter_title": "第五节 生物的变异",
+      "source_row": 412,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_7d08b9c63dfb",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 13,
+      "chapter_title": "第三章 生物的进化",
+      "source_row": 413,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_7a52efc5c31b",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 14,
+      "chapter_title": "第一节 地球上生命的起源",
+      "source_row": 414,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_7a8ed6ac98d1",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 15,
+      "chapter_title": "第二节 生物进化的历程",
+      "source_row": 415,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_390118755530",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 16,
+      "chapter_title": "第三节 生物进化的原因",
+      "source_row": 416,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_8c3bd488876d",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 17,
+      "chapter_title": "第八单元 健康地生活",
+      "source_row": 417,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_e580332f7c2c",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 18,
+      "chapter_title": "第一章 传染病和免疫",
+      "source_row": 418,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_09d3b327ec71",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 19,
+      "chapter_title": "第一节 传染病及其预防",
+      "source_row": 419,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_df164ea416c1",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 20,
+      "chapter_title": "第二节 免疫与计划免疫",
+      "source_row": 420,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_7f1039f9bc6d",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 21,
+      "chapter_title": "第二章 用药和急救",
+      "source_row": 421,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_e36b7ae6e5de",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 22,
+      "chapter_title": "第三章 了解自己 增进健康",
+      "source_row": 422,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_95d0396e1f69",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 23,
+      "chapter_title": "第一节 评价自己的健康状况",
+      "source_row": 423,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_c9c216605a95",
+      "textbook_id": "tb_1f1d4b4cc7e4",
+      "chapter_order": 24,
+      "chapter_title": "第二节 选择健康的生活方式",
+      "source_row": 424,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 import {
+  BookOpenIcon,
+  ClipboardCheckIcon,
   CompassIcon,
-  GraduationCapIcon,
+  FileQuestionIcon,
   ImageIcon,
-  MicroscopeIcon,
-  PenLineIcon,
-  ShapesIcon,
   SparklesIcon,
+  UsersIcon,
   VideoIcon,
 } from "lucide-react";
 
@@ -48,6 +48,7 @@ export const enUS: Translations = {
     import: "Import",
     export: "Export",
     exportAsMarkdown: "Export as Markdown",
+    exportAsWord: "Export as Word document",
     exportAsJSON: "Export as JSON",
     exportSuccess: "Conversation exported",
   },
@@ -60,9 +61,10 @@ export const enUS: Translations = {
 
   // Welcome
   welcome: {
-    greeting: "Hello, again!",
-    description:
-      "Welcome to 🦌 DeerFlow, an open source super agent. With built-in and custom skills, DeerFlow helps you search on the web, analyze data, and generate artifacts like slides, web pages and do almost anything.",
+    greeting: "Hi, I am your private assistant",
+    description: "",
+    digitalHumanHint:
+      "Choose a teaching task, and I will help fill in the missing details first.",
 
     createYourOwnSkill: "Create Your Own Skill",
     createYourOwnSkillDescription:
@@ -79,7 +81,7 @@ export const enUS: Translations = {
 
   // Input Box
   inputBox: {
-    placeholder: "How can I assist you today?",
+    placeholder: "Which teaching task should we handle today?",
     createSkillPrompt:
       "We're going to build a new skill step by step with `skill-creator`. To start, what do you want this skill to do?",
     addAttachments: "Add attachments",
@@ -107,8 +109,9 @@ export const enUS: Translations = {
     reasoningEffortHighDescription:
       "Full-dimensional Logic Deduction + Multi-path Verification + Backward Check",
     searchModels: "Search models...",
-    surpriseMe: "Surprise",
-    surpriseMePrompt: "Surprise me",
+    surpriseMe: "Teaching ideas",
+    surpriseMePrompt:
+      "Give me 3 teaching improvement ideas I can use today. Include the best classroom context, materials to prepare, and expected outcome.",
     followupLoading: "Generating follow-up questions...",
     followupConfirmTitle: "Send suggestion?",
     followupConfirmDescription:
@@ -117,28 +120,58 @@ export const enUS: Translations = {
     followupConfirmReplace: "Replace & send",
     suggestions: [
       {
-        suggestion: "Write",
-        prompt: "Write a blog post about the latest trends on [topic]",
-        icon: PenLineIcon,
-      },
-      {
-        suggestion: "Research",
+        suggestion: "Teaching design",
+        description:
+          "Confirm subject, textbook, chapter, and output scope before drafting plan, learning sheet, and homework.",
+        meta: "Planning",
         prompt:
-          "Conduct a deep dive research on [topic], and summarize the findings.",
-        icon: MicroscopeIcon,
+          "Please generate a teaching design. First confirm stage and subject, textbook version, textbook, chapter, class hours, output scope, student baseline, extra requirements, and objective focus; then generate the selected lesson plan, learning sheet, or homework design.",
+        icon: BookOpenIcon,
       },
       {
-        suggestion: "Collect",
-        prompt: "Collect data from [source] and create a report.",
-        icon: ShapesIcon,
+        suggestion: "Story video",
+        description:
+          "Turn a text background, picture book, or knowledge story into storyboard, narration, subtitles, and video assets.",
+        meta: "Media",
+        prompt:
+          "Help me create a story video asset pack. First confirm only the topic, duration, and target audience. Infer video type, purpose, aspect ratio, visual style, voiceover/subtitles, and output scope from the context, and ask at most one key follow-up question if necessary. Then generate storyboard, character settings, image/video prompts, narration/subtitles, and classroom follow-up questions; do not generate a real video file by default.",
+        icon: VideoIcon,
       },
       {
-        suggestion: "Learn",
-        prompt: "Learn about [topic] and create a tutorial.",
-        icon: GraduationCapIcon,
+        suggestion: "Quiz paper",
+        description:
+          "Build questions by objective, item type, difficulty, answers, and explanations.",
+        meta: "Assessment",
+        prompt:
+          "Create a quiz or paper around [grade/subject/knowledge points/test scenario]. Output test objectives, item structure, questions, reference answers, explanations, difficulty distribution, and a knowledge-point mapping table. First ask me for missing constraints.",
+        icon: FileQuestionIcon,
+      },
+      {
+        suggestion: "Grading analysis",
+        description:
+          "Summarize common errors, mastery gaps, leveled support, and feedback wording.",
+        meta: "Diagnosis",
+        prompt:
+          "Analyze [assignment/test/student answers/score data]. Output common problems, typical errors, knowledge mastery, leveled tutoring suggestions, a review-lesson flow, and student feedback wording. First tell me what materials I should upload or add.",
+        icon: ClipboardCheckIcon,
+      },
+      {
+        suggestion: "Student support",
+        description:
+          "Turn class management and family communication into actions and scripts.",
+        meta: "Communication",
+        prompt:
+          "Help me handle a [student management/class communication/family communication/individual student support] situation. Output situation judgment, communication strategy, action checklist, risk reminders, and ready-to-use wording. First ask for the necessary background.",
+        icon: UsersIcon,
       },
     ],
     suggestionsCreate: [
+      {
+        suggestion: "Teaching ideas",
+        prompt:
+          "Give me 3 teaching improvement ideas I can use today. Include the best classroom context, materials to prepare, and expected outcome.",
+        icon: SparklesIcon,
+      },
       {
         suggestion: "Webpage",
         prompt: "Create a webpage about [topic]",
@@ -255,7 +288,7 @@ export const enUS: Translations = {
 
   // Page titles (document title)
   pages: {
-    appName: "DeerFlow",
+    appName: "Teacher Assistant",
     chats: "Chats",
     newChat: "New chat",
     untitled: "Untitled",
@@ -352,6 +385,7 @@ export const enUS: Translations = {
     description: "Adjust how DeerFlow looks and behaves for you.",
     sections: {
       account: "Account",
+      personalInfo: "Personal Info",
       appearance: "Appearance",
       memory: "Memory",
       tools: "Tools",

@@ -1,0 +1,238 @@
+{
+  "metadata": {
+    "schema_version": "0.1.0",
+    "dataset_name": "K12 教材章节目录",
+    "textbook_id": "tb_9aa1196f0f3b",
+    "stage": "初中",
+    "grade": "7年级",
+    "subject": "生物",
+    "textbook_version": "人教版",
+    "textbook_name": "生物学 七年级下册",
+    "publisher": "人民教育出版社",
+    "chapter_count": 27,
+    "source_textbook_version": "人教版",
+    "source_textbook_name": "义务教育教科书·生物学 七年级下册",
+    "match_status": "exact",
+    "match_confidence": "high",
+    "normalized_source_textbook_name": "生物学 七年级下册",
+    "source_file": "source/K12教材章节明细表_更新版.xlsx"
+  },
+  "chapters": [
+    {
+      "chapter_id": "ch_638df7350dbf",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 1,
+      "chapter_title": "第四单元 生物圈中的人",
+      "source_row": 347,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_dc07ecd85414",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 2,
+      "chapter_title": "第一章 人的由来",
+      "source_row": 348,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_075f9f8c5c6d",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 3,
+      "chapter_title": "第一节 人类的起源和发展",
+      "source_row": 349,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_203283fee276",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 4,
+      "chapter_title": "第二节 人的生殖",
+      "source_row": 350,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_a572c0f61f98",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 5,
+      "chapter_title": "第三节 青春期",
+      "source_row": 351,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_4c54f26d564d",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 6,
+      "chapter_title": "第二章 人体的营养",
+      "source_row": 352,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_e910c570c630",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 7,
+      "chapter_title": "第一节 食物中的营养物质",
+      "source_row": 353,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_fb4761506521",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 8,
+      "chapter_title": "第二节 消化和吸收",
+      "source_row": 354,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_fdd51d3b9f57",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 9,
+      "chapter_title": "第三节 合理营养与食品安全",
+      "source_row": 355,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_28019d9bc381",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 10,
+      "chapter_title": "第三章 人体的呼吸",
+      "source_row": 356,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_c70cdfc01e4b",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 11,
+      "chapter_title": "第一节 呼吸道对空气的处理",
+      "source_row": 357,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_50f906dd12fd",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 12,
+      "chapter_title": "第二节 发生在肺内的气体交换",
+      "source_row": 358,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_85cc4692de10",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 13,
+      "chapter_title": "第四章 人体内物质的运输",
+      "source_row": 359,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_4678d23234ba",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 14,
+      "chapter_title": "第一节 流动的组织——血液",
+      "source_row": 360,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_78203b34f636",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 15,
+      "chapter_title": "第二节 血流的管道——血管",
+      "source_row": 361,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_7528ec140638",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 16,
+      "chapter_title": "第三节 输送血液的泵——心脏",
+      "source_row": 362,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_f5aa2d471336",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 17,
+      "chapter_title": "第四节 输血与血型",
+      "source_row": 363,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_df56607221f7",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 18,
+      "chapter_title": "第五章 人体内废物的排出",
+      "source_row": 364,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_1a4942d07003",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 19,
+      "chapter_title": "第六章 人体生命活动的调节",
+      "source_row": 365,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_232f84ca5af9",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 20,
+      "chapter_title": "第一节 人体对外界环境的感知",
+      "source_row": 366,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_03fd2f9636d1",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 21,
+      "chapter_title": "第二节 神经系统的组成",
+      "source_row": 367,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_b6b4ee0d489d",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 22,
+      "chapter_title": "第三节 神经调节的基本方式",
+      "source_row": 368,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_60e664677276",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 23,
+      "chapter_title": "第四节 激素调节",
+      "source_row": 369,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_919e04f3d8e9",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 24,
+      "chapter_title": "第七章 人类活动对生物圈的影响",
+      "source_row": 370,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_8bea385cf508",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 25,
+      "chapter_title": "第一节 分析人类活动对生态环境的影响",
+      "source_row": 371,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_1a44f666cc24",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 26,
+      "chapter_title": "第二节 探究环境污染对生物的影响",
+      "source_row": 372,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_a8bd1657f3cc",
+      "textbook_id": "tb_9aa1196f0f3b",
+      "chapter_order": 27,
+      "chapter_title": "第三节 拟定保护生态环境的计划",
+      "source_row": 373,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    }
+  ]
+}

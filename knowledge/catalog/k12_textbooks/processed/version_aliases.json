@@ -1,0 +1,12 @@
+{
+  "schema_version": "0.1.0",
+  "aliases": [
+    {
+      "subject": "语文",
+      "source_textbook_version": "人教版",
+      "canonical_textbook_version": "统编版",
+      "applies_to": "K12 语文学科教材目录",
+      "note": "语文学科现行口径中，人教版语文教材按统编版处理；原始来源字段仍保留用于追溯。"
+    }
+  ]
+}

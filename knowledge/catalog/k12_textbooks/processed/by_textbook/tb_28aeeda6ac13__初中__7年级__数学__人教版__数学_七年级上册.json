@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "schema_version": "0.1.0",
+    "dataset_name": "K12 教材章节目录",
+    "textbook_id": "tb_28aeeda6ac13",
+    "stage": "初中",
+    "grade": "7年级",
+    "subject": "数学",
+    "textbook_version": "人教版",
+    "textbook_name": "数学 七年级上册",
+    "publisher": "人民教育出版社",
+    "chapter_count": 19,
+    "source_textbook_version": "人教版",
+    "source_textbook_name": "义务教育教科书·数学 七年级上册",
+    "match_status": "exact",
+    "match_confidence": "high",
+    "normalized_source_textbook_name": "数学 七年级上册",
+    "source_file": "source/K12教材章节明细表_更新版.xlsx"
+  },
+  "chapters": [
+    {
+      "chapter_id": "ch_88c78f91138f",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 1,
+      "chapter_title": "第一章 有理数",
+      "source_row": 139,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_f9220b600ddb",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 2,
+      "chapter_title": "1.1 正数和负数",
+      "source_row": 140,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_e0fef685b710",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 3,
+      "chapter_title": "1.2 有理数",
+      "source_row": 141,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_076c7cf0acbb",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 4,
+      "chapter_title": "1.3 有理数的加减法",
+      "source_row": 142,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_9cb3d56e8e81",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 5,
+      "chapter_title": "1.4 有理数的乘除法",
+      "source_row": 143,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_4b20aecf5b16",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 6,
+      "chapter_title": "1.5 有理数的乘方",
+      "source_row": 144,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_c92a288d65c7",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 7,
+      "chapter_title": "第二章 整式的加减",
+      "source_row": 145,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_6a0c51d990e1",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 8,
+      "chapter_title": "2.1 整式",
+      "source_row": 146,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_f8c38d4c681e",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 9,
+      "chapter_title": "2.2 整式的加减",
+      "source_row": 147,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_7734d9388421",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 10,
+      "chapter_title": "第三章 一元一次方程",
+      "source_row": 148,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_113c1bd37374",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 11,
+      "chapter_title": "3.1 从算式到方程",
+      "source_row": 149,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_abf2da9e8f6f",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 12,
+      "chapter_title": "3.2 解一元一次方程(一)——合并同类项与移项",
+      "source_row": 150,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_05c3706d4b77",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 13,
+      "chapter_title": "3.3 解一元一次方程(二)——去括号与去分母",
+      "source_row": 151,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_bee02a724299",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 14,
+      "chapter_title": "3.4 实际问题与一元一次方程",
+      "source_row": 152,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_0b1a62b99ccb",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 15,
+      "chapter_title": "第四章 几何图形初步",
+      "source_row": 153,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_27d5ec71089e",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 16,
+      "chapter_title": "4.1 几何图形",
+      "source_row": 154,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_47b983cb5acf",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 17,
+      "chapter_title": "4.2 直线、射线、线段",
+      "source_row": 155,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_fdf5d7c1e32b",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 18,
+      "chapter_title": "4.3 角",
+      "source_row": 156,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_55131b844e6c",
+      "textbook_id": "tb_28aeeda6ac13",
+      "chapter_order": 19,
+      "chapter_title": "4.4 课题学习 设计制作长方体形状的包装纸盒",
+      "source_row": 157,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    }
+  ]
+}

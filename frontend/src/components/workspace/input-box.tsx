@@ -7,7 +7,6 @@ import {
   LightbulbIcon,
   PaperclipIcon,
   PlusIcon,
-  SparklesIcon,
   RocketIcon,
   XIcon,
   ZapIcon,
@@ -40,14 +39,10 @@ import {
   usePromptInputController,
   type PromptInputMessage,
 } from "@/components/ai-elements/prompt-input";
-import { Button } from "@/components/ui/button";
-import { ConfettiButton } from "@/components/ui/confetti-button";
 import {
   Dialog,
   DialogContent,
   DialogDescription,
-  DialogFooter,
-  DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
 import {
@@ -55,12 +50,10 @@ import {
   DropdownMenuLabel,
   DropdownMenuSeparator,
 } from "@/components/ui/dropdown-menu";
-import { fetch } from "@/core/api/fetcher";
-import { getBackendBaseURL } from "@/core/config";
 import { useI18n } from "@/core/i18n/hooks";
 import { useModels } from "@/core/models/hooks";
+import { getScenarioBySuggestionLabel } from "@/core/scenarios";
 import type { AgentThreadContext } from "@/core/threads";
-import { textOfMessage } from "@/core/threads/utils";
 import { cn } from "@/lib/utils";
 
 import {
@@ -72,7 +65,6 @@ import {
   ModelSelectorName,
   ModelSelectorTrigger,
 } from "../ai-elements/model-selector";
-import { Suggestion, Suggestions } from "../ai-elements/suggestion";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -80,8 +72,9 @@ import {
   DropdownMenuTrigger,
 } from "../ui/dropdown-menu";
 
-import { useThread } from "./messages/context";
 import { ModeHoverGuide } from "./mode-hover-guide";
+import { StoryVideoForm } from "./story-video-form";
+import { TeachingDesignForm } from "./teaching-design-form";
 import { Tooltip } from "./tooltip";
 
 type InputMode = "flash" | "thinking" | "pro" | "ultra";
@@ -107,10 +100,11 @@ export function InputBox({
   context,
   extraHeader,
   isWelcomeMode,
-  threadId,
   initialValue,
   onContextChange,
-  onFollowupsVisibilityChange,
+  onSuggestionPreviewChange,
+  onStoryVideoConfirm,
+  onTeachingDesignConfirm,
   onSubmit,
   onStop,
   ...props
@@ -132,7 +126,6 @@ export function InputBox({
    * decoupled from "the backend has created the thread" — see issue #2746.
    */
   isWelcomeMode?: boolean;
-  threadId: string;
   initialValue?: string;
   onContextChange?: (
     context: Omit<
@@ -143,7 +136,9 @@ export function InputBox({
       reasoning_effort?: "minimal" | "low" | "medium" | "high";
     },
   ) => void;
-  onFollowupsVisibilityChange?: (visible: boolean) => void;
+  onSuggestionPreviewChange?: (preview: string) => void;
+  onStoryVideoConfirm?: (prompt: string, initialRequest?: string) => void;
+  onTeachingDesignConfirm?: (prompt: string, initialRequest?: string) => void;
   onSubmit?: (message: PromptInputMessage) => void | Promise<void>;
   onStop?: () => void;
 }) {
@@ -151,21 +146,12 @@ export function InputBox({
   const searchParams = useSearchParams();
   const [modelDialogOpen, setModelDialogOpen] = useState(false);
   const { models } = useModels();
-  const { thread, isMock } = useThread();
   const { textInput } = usePromptInputController();
   const promptRootRef = useRef<HTMLDivElement | null>(null);
 
-  const [followups, setFollowups] = useState<string[]>([]);
-  const [followupsHidden, setFollowupsHidden] = useState(false);
-  const [followupsLoading, setFollowupsLoading] = useState(false);
-  const lastGeneratedForAiIdRef = useRef<string | null>(null);
-  const wasStreamingRef = useRef(false);
-  const messagesRef = useRef(thread.messages);
-
-  const [confirmOpen, setConfirmOpen] = useState(false);
-  const [pendingSuggestion, setPendingSuggestion] = useState<string | null>(
-    null,
-  );
+  const [teachingDesignDialogOpen, setTeachingDesignDialogOpen] =
+    useState(false);
+  const [storyVideoDialogOpen, setStoryVideoDialogOpen] = useState(false);
 
   useEffect(() => {
     if (models.length === 0) {
@@ -261,9 +247,6 @@ export function InputBox({
       if (!message.text.trim() && message.files.length === 0) {
         return;
       }
-      setFollowups([]);
-      setFollowupsHidden(false);
-      setFollowupsLoading(false);
 
       // Guard against submitting before the initial model auto-selection
       // effect has flushed thread settings to storage/state.
@@ -301,186 +284,67 @@ export function InputBox({
     form?.requestSubmit();
   }, []);
 
-  const handleFollowupClick = useCallback(
-    (suggestion: string) => {
-      if (status === "streaming") {
+  const openTeachingDesignForm = useCallback(() => {
+    setTeachingDesignDialogOpen(true);
+    textInput.clear();
+    onSuggestionPreviewChange?.("先补齐教学设计信息，再生成可编辑材料。");
+  }, [onSuggestionPreviewChange, textInput]);
+
+  const confirmTeachingDesignForm = useCallback(
+    (prompt: string) => {
+      setTeachingDesignDialogOpen(false);
+      if (onTeachingDesignConfirm) {
+        onTeachingDesignConfirm(prompt, "教学设计");
         return;
       }
-      const current = (textInput.value ?? "").trim();
-      if (current) {
-        setPendingSuggestion(suggestion);
-        setConfirmOpen(true);
-        return;
-      }
-      textInput.setInput(suggestion);
-      setFollowupsHidden(true);
+      textInput.setInput(prompt);
       setTimeout(() => requestFormSubmit(), 0);
     },
-    [requestFormSubmit, status, textInput],
+    [onTeachingDesignConfirm, requestFormSubmit, textInput],
   );
 
-  const confirmReplaceAndSend = useCallback(() => {
-    if (!pendingSuggestion) {
-      setConfirmOpen(false);
-      return;
-    }
-    textInput.setInput(pendingSuggestion);
-    setFollowupsHidden(true);
-    setConfirmOpen(false);
-    setPendingSuggestion(null);
-    setTimeout(() => requestFormSubmit(), 0);
-  }, [pendingSuggestion, requestFormSubmit, textInput]);
+  const openStoryVideoForm = useCallback(() => {
+    setStoryVideoDialogOpen(true);
+    textInput.clear();
+    onSuggestionPreviewChange?.("填写主题、时长和面向对象，其余由 AI 判断。");
+  }, [onSuggestionPreviewChange, textInput]);
 
-  const confirmAppendAndSend = useCallback(() => {
-    if (!pendingSuggestion) {
-      setConfirmOpen(false);
-      return;
-    }
-    const current = (textInput.value ?? "").trim();
-    const next = current
-      ? `${current}\n${pendingSuggestion}`
-      : pendingSuggestion;
-    textInput.setInput(next);
-    setFollowupsHidden(true);
-    setConfirmOpen(false);
-    setPendingSuggestion(null);
-    setTimeout(() => requestFormSubmit(), 0);
-  }, [pendingSuggestion, requestFormSubmit, textInput]);
-
-  const showFollowups =
-    !disabled &&
-    !isWelcomeMode &&
-    !followupsHidden &&
-    (followupsLoading || followups.length > 0);
-
-  useEffect(() => {
-    onFollowupsVisibilityChange?.(showFollowups);
-  }, [onFollowupsVisibilityChange, showFollowups]);
-
-  useEffect(() => {
-    return () => onFollowupsVisibilityChange?.(false);
-  }, [onFollowupsVisibilityChange]);
-
-  useEffect(() => {
-    messagesRef.current = thread.messages;
-  }, [thread.messages]);
-
-  useEffect(() => {
-    const streaming = status === "streaming";
-    const wasStreaming = wasStreamingRef.current;
-    wasStreamingRef.current = streaming;
-    if (!wasStreaming || streaming) {
-      return;
-    }
-
-    if (disabled || isMock) {
-      return;
-    }
-
-    const lastAi = [...messagesRef.current]
-      .reverse()
-      .find((m) => m.type === "ai");
-    const lastAiId = lastAi?.id ?? null;
-    if (!lastAiId || lastAiId === lastGeneratedForAiIdRef.current) {
-      return;
-    }
-    lastGeneratedForAiIdRef.current = lastAiId;
-
-    const recent = messagesRef.current
-      .filter((m) => m.type === "human" || m.type === "ai")
-      .map((m) => {
-        const role = m.type === "human" ? "user" : "assistant";
-        const content = textOfMessage(m) ?? "";
-        return { role, content };
-      })
-      .filter((m) => m.content.trim().length > 0)
-      .slice(-6);
-
-    if (recent.length === 0) {
-      return;
-    }
-
-    const controller = new AbortController();
-    setFollowupsHidden(false);
-    setFollowupsLoading(true);
-    setFollowups([]);
-
-    fetch(`${getBackendBaseURL()}/api/threads/${threadId}/suggestions`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        messages: recent,
-        n: 3,
-        model_name: context.model_name ?? undefined,
-      }),
-      signal: controller.signal,
-    })
-      .then(async (res) => {
-        if (!res.ok) {
-          return { suggestions: [] as string[] };
-        }
-        return (await res.json()) as { suggestions?: string[] };
-      })
-      .then((data) => {
-        const suggestions = (data.suggestions ?? [])
-          .map((s) => (typeof s === "string" ? s.trim() : ""))
-          .filter((s) => s.length > 0)
-          .slice(0, 5);
-        setFollowups(suggestions);
-      })
-      .catch(() => {
-        setFollowups([]);
-      })
-      .finally(() => {
-        setFollowupsLoading(false);
-      });
-
-    return () => controller.abort();
-  }, [context.model_name, disabled, isMock, status, threadId]);
+  const confirmStoryVideoForm = useCallback(
+    (prompt: string) => {
+      setStoryVideoDialogOpen(false);
+      if (onStoryVideoConfirm) {
+        onStoryVideoConfirm(prompt, "故事视频");
+        return;
+      }
+      textInput.setInput(prompt);
+      setTimeout(() => requestFormSubmit(), 0);
+    },
+    [onStoryVideoConfirm, requestFormSubmit, textInput],
+  );
 
   return (
     <div
       ref={promptRootRef}
       className={cn(
         "relative flex flex-col",
-        isWelcomeMode ? "gap-4" : "gap-2",
+        isWelcomeMode ? "gap-1" : "gap-2",
       )}
     >
-      {showFollowups && (
-        <div className="flex items-center justify-center pb-1">
-          <div className="flex items-center gap-2">
-            {followupsLoading ? (
-              <div className="text-muted-foreground bg-background/80 rounded-full border px-4 py-1.5 text-xs backdrop-blur-sm">
-                {t.inputBox.followupLoading}
-              </div>
-            ) : (
-              <Suggestions className="w-fit items-center">
-                {followups.map((s) => (
-                  <Suggestion
-                    key={s}
-                    className="py-1.5"
-                    suggestion={s}
-                    onClick={() => handleFollowupClick(s)}
-                  />
-                ))}
-                <Button
-                  aria-label={t.common.close}
-                  className="text-muted-foreground h-auto cursor-pointer rounded-full px-2.5 py-1.5 text-xs font-normal"
-                  variant="outline"
-                  size="sm"
-                  type="button"
-                  onClick={() => setFollowupsHidden(true)}
-                >
-                  <XIcon className="size-4" />
-                </Button>
-              </Suggestions>
-            )}
-          </div>
+      {extraHeader && (
+        <div
+          className={cn(
+            "z-10 flex items-center justify-center",
+            isWelcomeMode ? "relative -mb-1" : "absolute top-0 right-0 left-0",
+          )}
+        >
+          {extraHeader}
         </div>
       )}
       <PromptInput
         className={cn(
           "bg-background/85 rounded-2xl backdrop-blur-sm transition-all duration-300 ease-out *:data-[slot='input-group']:rounded-2xl",
+          isWelcomeMode &&
+            "*:data-[slot='input-group']:bg-card/95 shadow-lg *:data-[slot='input-group']:shadow-md",
           className,
         )}
         disabled={disabled}
@@ -489,19 +353,12 @@ export function InputBox({
         onSubmit={handleSubmit}
         {...props}
       >
-        {extraHeader && (
-          <div className="absolute top-0 right-0 left-0 z-10">
-            <div className="absolute right-0 bottom-0 left-0 flex items-center justify-center">
-              {extraHeader}
-            </div>
-          </div>
-        )}
         <PromptInputAttachments>
           {(attachment) => <PromptInputAttachment data={attachment} />}
         </PromptInputAttachments>
         <PromptInputBody className="absolute top-0 right-0 left-0 z-3">
           <PromptInputTextarea
-            className={cn("size-full")}
+            className={cn("size-full", isWelcomeMode && "min-h-24")}
             disabled={disabled}
             placeholder={t.inputBox.placeholder}
             autoFocus={autoFocus}
@@ -509,7 +366,7 @@ export function InputBox({
           />
         </PromptInputBody>
         <PromptInputFooter className="flex">
-          <PromptInputTools>
+          <PromptInputTools className="min-w-0 flex-1 overflow-x-auto">
             {/* TODO: Add more connectors here
           <PromptInputActionMenu>
             <PromptInputActionMenuTrigger className="px-2!" />
@@ -807,6 +664,16 @@ export function InputBox({
                 </PromptInputActionMenuContent>
               </PromptInputActionMenu>
             )}
+            {isWelcomeMode && searchParams.get("mode") !== "skill" && (
+              <>
+                <div className="bg-border mx-1 h-4 w-px shrink-0" />
+                <SuggestionList
+                  onPreviewChange={onSuggestionPreviewChange}
+                  onStoryVideoOpen={openStoryVideoForm}
+                  onTeachingDesignOpen={openTeachingDesignForm}
+                />
+              </>
+            )}
           </PromptInputTools>
           <PromptInputTools>
             <ModelSelector
@@ -860,43 +727,69 @@ export function InputBox({
         )}
       </PromptInput>
 
-      {isWelcomeMode && searchParams.get("mode") !== "skill" && (
-        <div className="flex items-center justify-center pt-2">
-          <SuggestionList />
-        </div>
-      )}
-
-      <Dialog open={confirmOpen} onOpenChange={setConfirmOpen}>
-        <DialogContent>
-          <DialogHeader>
-            <DialogTitle>{t.inputBox.followupConfirmTitle}</DialogTitle>
-            <DialogDescription>
-              {t.inputBox.followupConfirmDescription}
-            </DialogDescription>
-          </DialogHeader>
-          <DialogFooter>
-            <Button variant="outline" onClick={() => setConfirmOpen(false)}>
-              {t.common.cancel}
-            </Button>
-            <Button variant="secondary" onClick={confirmAppendAndSend}>
-              {t.inputBox.followupConfirmAppend}
-            </Button>
-            <Button onClick={confirmReplaceAndSend}>
-              {t.inputBox.followupConfirmReplace}
-            </Button>
-          </DialogFooter>
+      <Dialog
+        open={teachingDesignDialogOpen}
+        onOpenChange={setTeachingDesignDialogOpen}
+      >
+        <DialogContent className="max-h-[88vh] overflow-y-auto sm:max-w-4xl">
+          <DialogTitle className="sr-only">教学设计信息</DialogTitle>
+          <DialogDescription className="sr-only">
+            请确认教学设计关键信息。
+          </DialogDescription>
+          <TeachingDesignForm
+            surface="dialog"
+            onCancel={() => setTeachingDesignDialogOpen(false)}
+            onConfirm={confirmTeachingDesignForm}
+          />
+        </DialogContent>
+      </Dialog>
+      <Dialog open={storyVideoDialogOpen} onOpenChange={setStoryVideoDialogOpen}>
+        <DialogContent className="max-h-[88vh] overflow-y-auto sm:max-w-3xl">
+          <DialogTitle className="sr-only">故事视频信息</DialogTitle>
+          <DialogDescription className="sr-only">
+            请确认故事视频核心信息。
+          </DialogDescription>
+          <StoryVideoForm
+            surface="dialog"
+            onCancel={() => setStoryVideoDialogOpen(false)}
+            onConfirm={confirmStoryVideoForm}
+          />
         </DialogContent>
       </Dialog>
     </div>
   );
 }
 
-function SuggestionList() {
+function SuggestionList({
+  onPreviewChange,
+  onStoryVideoOpen,
+  onTeachingDesignOpen,
+}: {
+  onPreviewChange?: (preview: string) => void;
+  onStoryVideoOpen?: () => void;
+  onTeachingDesignOpen?: () => void;
+}) {
   const { t } = useI18n();
   const { textInput } = usePromptInputController();
+  const [selectedSuggestion, setSelectedSuggestion] = useState<string | null>(
+    null,
+  );
   const handleSuggestionClick = useCallback(
-    (prompt: string | undefined) => {
+    (prompt: string | undefined, preview?: string, label?: string) => {
       if (!prompt) return;
+      if (preview) {
+        onPreviewChange?.(preview);
+      }
+      setSelectedSuggestion(label ?? null);
+      const scenario = getScenarioBySuggestionLabel(label);
+      if (scenario?.id === "teaching-design") {
+        onTeachingDesignOpen?.();
+        return;
+      }
+      if (scenario?.id === "story-video") {
+        onStoryVideoOpen?.();
+        return;
+      }
       textInput.setInput(prompt);
       setTimeout(() => {
         const textarea = document.querySelector<HTMLTextAreaElement>(
@@ -912,29 +805,78 @@ function SuggestionList() {
         }
       }, 500);
     },
+    [onPreviewChange, onStoryVideoOpen, onTeachingDesignOpen, textInput],
+  );
+  const handleSuggestionClear = useCallback(
+    (prompt: string | undefined) => {
+      setSelectedSuggestion(null);
+      if (prompt && textInput.value === prompt) {
+        textInput.clear();
+      }
+    },
     [textInput],
   );
   return (
-    <Suggestions className="min-h-16 w-fit items-start">
-      <ConfettiButton
-        className="text-muted-foreground cursor-pointer rounded-full px-4 text-xs font-normal"
-        variant="outline"
-        size="sm"
-        onClick={() => handleSuggestionClick(t.inputBox.surpriseMePrompt)}
-      >
-        <SparklesIcon className="size-4" /> {t.inputBox.surpriseMe}
-      </ConfettiButton>
-      {t.inputBox.suggestions.map((suggestion) => (
-        <Suggestion
-          key={suggestion.suggestion}
-          icon={suggestion.icon}
-          suggestion={suggestion.suggestion}
-          onClick={() => handleSuggestionClick(suggestion.prompt)}
-        />
-      ))}
+    <div className="flex min-w-0 items-center gap-1 overflow-x-auto">
+      {t.inputBox.suggestions.map((suggestion) => {
+        const selected = selectedSuggestion === suggestion.suggestion;
+        const preview = suggestion.description ?? suggestion.suggestion;
+        return selected ? (
+          <span
+            key={suggestion.suggestion}
+            className="bg-primary/10 text-primary flex h-8 shrink-0 items-center gap-1 rounded-md px-2 text-xs font-medium"
+            onMouseEnter={() => onPreviewChange?.(preview)}
+          >
+            <button
+              className="cursor-pointer whitespace-nowrap"
+              type="button"
+              onClick={() =>
+                handleSuggestionClick(
+                  suggestion.prompt,
+                  preview,
+                  suggestion.suggestion,
+                )
+              }
+            >
+              {suggestion.suggestion}
+            </button>
+            <button
+              aria-label={t.common.close}
+              className="hover:bg-primary/15 -mr-1 flex size-5 cursor-pointer items-center justify-center rounded-sm"
+              type="button"
+              onClick={() => handleSuggestionClear(suggestion.prompt)}
+            >
+              <XIcon className="size-3" />
+            </button>
+          </span>
+        ) : (
+          <button
+            key={suggestion.suggestion}
+            className="text-muted-foreground hover:bg-secondary hover:text-foreground focus-visible:ring-ring/40 flex h-8 shrink-0 cursor-pointer items-center rounded-md px-2 text-xs font-normal whitespace-nowrap transition-colors focus-visible:ring-2 focus-visible:outline-hidden"
+            type="button"
+            onFocus={() => onPreviewChange?.(preview)}
+            onMouseEnter={() => onPreviewChange?.(preview)}
+            onClick={() =>
+              handleSuggestionClick(
+                suggestion.prompt,
+                preview,
+                suggestion.suggestion,
+              )
+            }
+          >
+            {suggestion.suggestion}
+          </button>
+        );
+      })}
       <DropdownMenu>
         <DropdownMenuTrigger asChild>
-          <Suggestion icon={PlusIcon} suggestion={t.common.create} />
+          <button
+            className="text-muted-foreground hover:bg-secondary hover:text-foreground focus-visible:ring-ring/40 flex h-8 shrink-0 cursor-pointer items-center gap-1 rounded-md px-2 text-xs font-normal whitespace-nowrap transition-colors focus-visible:ring-2 focus-visible:outline-hidden"
+            type="button"
+          >
+            <PlusIcon className="size-3.5" />
+            {t.common.create}
+          </button>
         </DropdownMenuTrigger>
         <DropdownMenuContent align="start">
           <DropdownMenuGroup>
@@ -945,7 +887,13 @@ function SuggestionList() {
                 !("type" in suggestion) && (
                   <DropdownMenuItem
                     key={suggestion.suggestion}
-                    onClick={() => handleSuggestionClick(suggestion.prompt)}
+                    onClick={() =>
+                      handleSuggestionClick(
+                        suggestion.prompt,
+                        suggestion.prompt,
+                        suggestion.suggestion,
+                      )
+                    }
                   >
                     {suggestion.icon && <suggestion.icon className="size-4" />}
                     {suggestion.suggestion}
@@ -956,7 +904,7 @@ function SuggestionList() {
           </DropdownMenuGroup>
         </DropdownMenuContent>
       </DropdownMenu>
-    </Suggestions>
+    </div>
   );
 }
 

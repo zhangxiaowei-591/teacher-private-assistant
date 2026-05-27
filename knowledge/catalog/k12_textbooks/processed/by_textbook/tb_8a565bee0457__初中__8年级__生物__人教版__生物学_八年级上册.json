@@ -1,0 +1,238 @@
+{
+  "metadata": {
+    "schema_version": "0.1.0",
+    "dataset_name": "K12 教材章节目录",
+    "textbook_id": "tb_8a565bee0457",
+    "stage": "初中",
+    "grade": "8年级",
+    "subject": "生物",
+    "textbook_version": "人教版",
+    "textbook_name": "生物学 八年级上册",
+    "publisher": "人民教育出版社",
+    "chapter_count": 27,
+    "source_textbook_version": "人教版",
+    "source_textbook_name": "义务教育教科书·生物学 八年级上册",
+    "match_status": "exact",
+    "match_confidence": "high",
+    "normalized_source_textbook_name": "生物学 八年级上册",
+    "source_file": "source/K12教材章节明细表_更新版.xlsx"
+  },
+  "chapters": [
+    {
+      "chapter_id": "ch_e89ad50abd2d",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 1,
+      "chapter_title": "第五单元 生物圈中的其他生物",
+      "source_row": 374,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_5e0d4904c0ef",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 2,
+      "chapter_title": "第一章 动物的主要类群",
+      "source_row": 375,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_1fe2dafb1d55",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 3,
+      "chapter_title": "第一节 腔肠动物和扁形动物",
+      "source_row": 376,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_3deefe36ded6",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 4,
+      "chapter_title": "第二节 线形动物和环节动物",
+      "source_row": 377,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_4dce0ee62eda",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 5,
+      "chapter_title": "第三节 软体动物和节肢动物",
+      "source_row": 378,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_0748e907cd46",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 6,
+      "chapter_title": "第四节 鱼",
+      "source_row": 379,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_d7bef5b2d90f",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 7,
+      "chapter_title": "第五节 两栖动物和爬行动物",
+      "source_row": 380,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_15fce250171c",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 8,
+      "chapter_title": "第六节 鸟",
+      "source_row": 381,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_6baf8d56db33",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 9,
+      "chapter_title": "第七节 哺乳动物",
+      "source_row": 382,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_90ba86c4a3ff",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 10,
+      "chapter_title": "第二章 动物的运动和行为",
+      "source_row": 383,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_09df128ec697",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 11,
+      "chapter_title": "第一节 动物的运动",
+      "source_row": 384,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_635c65f352c7",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 12,
+      "chapter_title": "第二节 先天性行为和学习行为",
+      "source_row": 385,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_b47fafd47363",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 13,
+      "chapter_title": "第三节 社会行为",
+      "source_row": 386,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_755bc9510bdb",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 14,
+      "chapter_title": "第三章 动物在生物圈中的作用",
+      "source_row": 387,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_f5815f1ac537",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 15,
+      "chapter_title": "第四章 细菌和真菌",
+      "source_row": 388,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_6594d1db2362",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 16,
+      "chapter_title": "第一节 细菌和真菌的分布",
+      "source_row": 389,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_bbf92b6b123d",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 17,
+      "chapter_title": "第二节 细菌",
+      "source_row": 390,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_861209b1a32b",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 18,
+      "chapter_title": "第三节 真菌",
+      "source_row": 391,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_0eae2c0cc2ed",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 19,
+      "chapter_title": "第四节 细菌和真菌在自然界中的作用",
+      "source_row": 392,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_20ffa586d813",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 20,
+      "chapter_title": "第五节 人类对细菌和真菌的利用",
+      "source_row": 393,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_351da877eb4c",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 21,
+      "chapter_title": "第五章 病毒",
+      "source_row": 394,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_950fe5eae2c5",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 22,
+      "chapter_title": "第六单元 生物的多样性及其保护",
+      "source_row": 395,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_017637b9e5d6",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 23,
+      "chapter_title": "第一章 根据生物的特征进行分类",
+      "source_row": 396,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_a9fb7da7ce5f",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 24,
+      "chapter_title": "第一节 尝试对生物进行分类",
+      "source_row": 397,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_ca38b2973450",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 25,
+      "chapter_title": "第二节 从种到界",
+      "source_row": 398,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_b2bd8023ebf3",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 26,
+      "chapter_title": "第二章 认识生物的多样性",
+      "source_row": 399,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    },
+    {
+      "chapter_id": "ch_3c76251c10ee",
+      "textbook_id": "tb_8a565bee0457",
+      "chapter_order": 27,
+      "chapter_title": "第三章 保护生物的多样性",
+      "source_row": 400,
+      "source_file": "source/K12教材章节明细表_更新版.xlsx"
+    }
+  ]
+}
