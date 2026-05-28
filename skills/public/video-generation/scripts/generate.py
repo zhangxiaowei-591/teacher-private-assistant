@@ -16,6 +16,23 @@ DASHSCOPE_DEFAULT_MODEL = "vidu/viduq3-turbo_text2video"
 GEMINI_DEFAULT_MODEL = "veo-3.1-generate-preview"
 
 
+def _load_repo_env() -> None:
+    """Load repo-root .env when the script is called outside the dev launcher."""
+    try:
+        from dotenv import load_dotenv
+    except ImportError:
+        return
+
+    for parent in Path(__file__).resolve().parents:
+        env_file = parent / ".env"
+        if env_file.exists():
+            load_dotenv(env_file, override=False)
+            return
+
+
+_load_repo_env()
+
+
 class VideoGenerationError(RuntimeError):
     """Raised when a provider cannot complete video generation."""
 
@@ -162,9 +179,9 @@ def generate_dashscope_vidu_video(
     poll_interval: int = 10,
     timeout_seconds: int = 600,
 ) -> str:
-    api_key = os.getenv("DASHSCOPE_API_KEY")
+    api_key = os.getenv("DASHSCOPE_VIDEO_API_KEY") or os.getenv("DASHSCOPE_API_KEY")
     if not api_key:
-        raise VideoGenerationError("DASHSCOPE_API_KEY is not set")
+        raise VideoGenerationError("DASHSCOPE_VIDEO_API_KEY or DASHSCOPE_API_KEY is not set")
 
     prompt = _load_prompt(prompt_file)
     base_url = (base_url or os.getenv("DASHSCOPE_VIDEO_BASE_URL") or DASHSCOPE_DEFAULT_BASE_URL).rstrip("/")
@@ -272,7 +289,7 @@ def _resolve_provider(provider: str | None) -> str:
     provider = provider or os.getenv("VIDEO_GENERATION_PROVIDER")
     if provider:
         return provider
-    if os.getenv("DASHSCOPE_API_KEY"):
+    if os.getenv("DASHSCOPE_VIDEO_API_KEY") or os.getenv("DASHSCOPE_API_KEY"):
         return "dashscope_vidu"
     return "gemini_veo"
 

@@ -185,8 +185,9 @@ python /mnt/skills/public/video-generation/scripts/generate.py \
 底层 `video-generation` 支持 provider 环境变量。阿里云百炼 Vidu 推荐配置：
 
 ```bash
+# 主模型仍使用 DASHSCOPE_API_KEY；故事视频使用 DASHSCOPE_VIDEO_API_KEY，避免两类能力互相覆盖。
 VIDEO_GENERATION_PROVIDER=dashscope_vidu
-DASHSCOPE_API_KEY=...
+DASHSCOPE_VIDEO_API_KEY=...
 DASHSCOPE_VIDEO_BASE_URL=https://dashscope.aliyuncs.com/api/v1
 DASHSCOPE_VIDEO_MODEL=vidu/viduq3-turbo_text2video
 ```
@@ -350,13 +351,13 @@ python /mnt/skills/public/story-video-generation/scripts/assemble.py \
 
 默认目标是生成最终 mp4。先完成素材包和 manifest，再按工具可用性进入镜头生成与合成。
 
-满足以下条件时，应继续生成真实视频：
+真实视频生成的默认策略是先尝试、再根据真实返回处理，不要凭空判断“未检测到工具或密钥”。满足以下条件时，应继续生成真实视频：
 
 - 当前环境明确存在已验证可用的视频生成工具或脚本。
 - 工具调用有可观察的完成、失败或超时状态。
 - 已有足够镜头素材，或者可以通过图像生成/视频生成能力继续生成镜头素材。
 
-如果任一条件不满足，直接说明缺少的内部环节，并交付可用于后续生成视频的素材包、manifest 和已生成素材；不要循环等待，不要伪造视频链接、文件路径或生成成功状态。
+如果不确定工具或密钥是否可用，先调用底层脚本检测。只有脚本真实返回缺少密钥、命令不存在、超时或服务错误时，才说明缺少的内部环节，并交付可用于后续生成视频的素材包、manifest 和已生成素材；不要循环等待，不要伪造视频链接、文件路径或生成成功状态。
 
 工具能力判断是系统内部执行逻辑，不是用户需要回答的问题。不要向用户询问“当前环境是否有图像生成工具/脚本执行能力/视频生成能力”。正确处理方式是：
 
@@ -364,6 +365,7 @@ python /mnt/skills/public/story-video-generation/scripts/assemble.py \
 - 工具缺失、密钥缺失、脚本不可执行或超时时，自动降级到可完成的交付物。
 - 降级交付时，简短说明缺少的内部环节，并输出素材包、manifest、字幕和提示词。
 - 不要在进度已完成后再追问用户是否要继续、是否有工具或是否真实需要。
+- 禁止输出“当前环境是否配置视频生成服务/API 密钥？”这类确认问题；如果不确定配置是否可用，先实际调用底层脚本，由脚本返回成功、失败或超时。
 
 推荐异常提示：
 

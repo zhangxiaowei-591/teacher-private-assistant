@@ -12,8 +12,10 @@ This skill generates high-quality videos using structured prompts and a Python s
 The script supports multiple providers. Use environment variables instead of hardcoding secrets:
 
 ```bash
+# Main assistant text model key lives in DASHSCOPE_API_KEY.
+# Video generation uses DASHSCOPE_VIDEO_API_KEY so it can be switched independently.
 VIDEO_GENERATION_PROVIDER=dashscope_vidu
-DASHSCOPE_API_KEY=...
+DASHSCOPE_VIDEO_API_KEY=...
 DASHSCOPE_VIDEO_BASE_URL=https://dashscope.aliyuncs.com/api/v1
 DASHSCOPE_VIDEO_MODEL=vidu/viduq3-turbo_text2video
 ```
@@ -87,7 +89,11 @@ Use this provider for Alibaba Cloud Bailian/Vidu text-to-video generation.
 
 Required environment variables:
 
-- `DASHSCOPE_API_KEY`
+- `DASHSCOPE_VIDEO_API_KEY`
+
+Compatibility fallback:
+
+- If `DASHSCOPE_VIDEO_API_KEY` is not set, the script falls back to `DASHSCOPE_API_KEY` for local testing. Production teacher-assistant deployments should keep text-generation and video-generation keys split.
 
 Recommended environment variables:
 

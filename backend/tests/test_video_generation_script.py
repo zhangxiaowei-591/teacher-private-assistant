@@ -55,7 +55,8 @@ def test_dashscope_vidu_creates_task_polls_and_downloads_video(tmp_path, monkeyp
             )
         return FakeResponse(content=b"fake mp4 bytes")
 
-    monkeypatch.setenv("DASHSCOPE_API_KEY", "test-key")
+    monkeypatch.setenv("DASHSCOPE_API_KEY", "main-model-key")
+    monkeypatch.setenv("DASHSCOPE_VIDEO_API_KEY", "video-key")
     monkeypatch.setenv("DASHSCOPE_VIDEO_BASE_URL", "https://dashscope.aliyuncs.com/api/v1")
     monkeypatch.setattr(video_generation.requests, "post", fake_post)
     monkeypatch.setattr(video_generation.requests, "get", fake_get)
@@ -76,7 +77,7 @@ def test_dashscope_vidu_creates_task_polls_and_downloads_video(tmp_path, monkeyp
     assert output_file.read_bytes() == b"fake mp4 bytes"
     create_call = calls["post"][0]
     assert create_call["url"].endswith("/services/aigc/video-generation/video-synthesis")
-    assert create_call["headers"]["Authorization"] == "Bearer test-key"
+    assert create_call["headers"]["Authorization"] == "Bearer video-key"
     assert create_call["headers"]["X-DashScope-Async"] == "enable"
     assert create_call["json"]["model"] == "vidu/viduq3-turbo_text2video"
     assert create_call["json"]["input"]["prompt"] == "A classroom friendly story video."
@@ -84,8 +85,14 @@ def test_dashscope_vidu_creates_task_polls_and_downloads_video(tmp_path, monkeyp
     assert calls["get"][0]["url"].endswith("/tasks/task-123")
 
 
-def test_provider_defaults_to_dashscope_when_dashscope_key_exists(monkeypatch):
-    monkeypatch.setenv("DASHSCOPE_API_KEY", "test-key")
+def test_provider_defaults_to_dashscope_when_video_key_exists(monkeypatch):
+    monkeypatch.setenv("DASHSCOPE_VIDEO_API_KEY", "video-key")
+    assert video_generation._resolve_provider(None) == "dashscope_vidu"
+
+
+def test_provider_defaults_to_dashscope_when_main_key_exists_for_compatibility(monkeypatch):
+    monkeypatch.delenv("DASHSCOPE_VIDEO_API_KEY", raising=False)
+    monkeypatch.setenv("DASHSCOPE_API_KEY", "main-model-key")
     assert video_generation._resolve_provider(None) == "dashscope_vidu"
 
 
